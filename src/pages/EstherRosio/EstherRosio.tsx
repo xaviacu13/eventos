@@ -188,7 +188,7 @@ const EstherRosio = () => {
       <main className="esther-rosio-page">
         {!isOpenCard ? (
           <Envelope
-            coupleName="Con mucho cariño"
+            coupleName="Con cariño"
             guestName="Esther Rosio Correa C."
             setOpenCard={openInvitation}
           />
