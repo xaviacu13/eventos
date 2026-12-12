@@ -79,8 +79,7 @@ export default function BirthdayCard({
             Hay personas que hacen más bonito el mundo con su presencia, y tú
             eres una de ellas. Hoy deseo que la vida te abrace con nuevas
             alegrías, que tus sueños encuentren su camino y que cada día tengas
-            una razón para sonreír. Que nunca te falten amor, salud y
-            bendiciones. < br/> ¡Disfruta cada instante, porque hoy es un dia muy especial!
+            una razón para sonreír.
           </InvitationDescription>
           <HeroBottom>¡Feliz cumpleaños!</HeroBottom>
         </HeroContent>

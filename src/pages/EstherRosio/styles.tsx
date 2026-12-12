@@ -650,3 +650,19 @@ export const LocationContainer = styled("div")({
   gap: "2rem",
   textAlign: "center",
 });
+
+export const SunflowerNote = styled("p")(({ theme }) => ({
+  fontFamily: "'Parisienne', cursive",
+  fontSize: "clamp(1.5rem, 3vw, 2rem)",
+  fontWeight: 600,
+  color: "#C7A45A",
+  textAlign: "center",
+  lineHeight: 1.5,
+  marginTop: "24px",
+  textShadow: "0 2px 8px rgba(199, 164, 90, 0.20)",
+
+  [theme.breakpoints.down("sm")]: {
+    fontSize: "1.45rem",
+    padding: "0 12px",
+  },
+}));

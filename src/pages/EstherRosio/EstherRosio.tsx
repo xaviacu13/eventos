@@ -40,7 +40,25 @@ const LOVE_MESSAGES = [
   "Mi pedacito de cielo. ☁️",
   "Te quiero, mi niña hermosa.",
   "Me encanta cuando sonríes.",
-  "Te amo ❤️",
+  "I love you ❤️",
+  "Eres mi alegría y mi inspiración.",
+  "Siempre estás en mis pensamientos.",
+  "Eres mi razón de sonreír.",
+  "Te quiero más de lo que las palabras pueden expresar.",
+  "Eres mi sol en los días nublados.",
+  "Me haces sentir muy feliz.",
+  "Eres la persona más maravillosa que conozco.",
+  "Siempre me haces sentir especial.",
+  "Eres mi todo, mi amor eterno.",
+  "Te quiero con todo mi corazón.",
+  "Eres la luz que ilumina mi vida.",
+  "Me haces sentir completo/a y amado/a.",
+  "Me haces sentir como la persona más afortunada del mundo.",
+  "Eres mi refugio seguro y mi lugar feliz.",
+  "Siempre me haces sentir una persona increíblemente afortunada.",
+  "Eres una muy especial y única en mi vida.",
+  "No puedo evitar sonreír cuando pienso en ti.",
+  "Entre todas las flores del mundo, tú eres la más hermosa.",
 
   // Más frases románticas
   "Eres mi pensamiento favorito.",
@@ -114,10 +132,6 @@ const EstherRosio = () => {
     }
   }
 
-  // =========================================
-  // ABRIR INVITACIÓN
-  // =========================================
-
   async function openInvitation() {
     setIsOpenCard(true);
 
@@ -141,6 +155,15 @@ const EstherRosio = () => {
       );
     }
   }
+
+  useEffect(() => {
+    document.title = "¡Feliz cumpleaños, Esther! 🌻";
+
+    return () => {
+      document.title = "Momentos especiales";
+    };
+  }, []);
+
   const handleSunflowerClick = () => {
     const randomIndex = Math.floor(Math.random() * LOVE_MESSAGES.length);
 
@@ -165,7 +188,7 @@ const EstherRosio = () => {
       <main className="esther-rosio-page">
         {!isOpenCard ? (
           <Envelope
-            coupleName="Con Cariño"
+            coupleName="Con mucho cariño"
             guestName="Esther Rosio Correa C."
             setOpenCard={openInvitation}
           />
@@ -229,16 +252,26 @@ const EstherRosio = () => {
             </section>
 
             <section className="intro">
-              <p className="eyebrow">UN DÍA PARA RECORDAR</p>
+              <p className="eyebrow">ESTE DÍA TAN ESPECIAL</p>
 
               <h2>
-                Hoy quiero <em>celebrar contigo</em>
+                Quiero <em>celebrar contigo</em>
               </h2>
 
               <p className="body-copy">
-                Hay fechas que se convierten en recuerdos especiales. Hoy es una
-                oportunidad para agradecer por la vida, compartir sonrisas y
-                disfrutar de cada momento.
+                Hay fechas que se convierten en únicas e inolvidables, y hoy es
+                una de ellas. Quiero aprovechar este momento para agradecerte
+                por tu amistad, tu cariño, tu presencia en mi vida y por todos
+                esos momentos tan bonitos e inolvidables que me has regalado.{" "}
+                <br />
+                También le agradezco a Dios por el regalo de la vida y por
+                haberme permitido conocerte, compartir sonrisas, disfrutar de
+                esos momentos únicos y crear recuerdos que llevaré siempre en mi
+                corazón. Gracias por ser una persona tan especial y admirable.{" "}
+                <br />
+                Deseo que la vida nos permita volver a vernos y nos siga
+                regalando muchos momentos hermosos para compartir y convrtir en
+                esos momentos que nunca mueren...
               </p>
               <BirthdayCalendar />
 
@@ -314,11 +347,14 @@ const EstherRosio = () => {
               <p className="script">Con cariño</p>
 
               <h2>Xavier M. Acuña</h2>
-
+              <p>UN RECUERDO ESPECIAL PARA UN DÍA ESPECIAL</p>
               <span className="footer-line" />
 
-              <p>UN RECUERDO ESPECIAL PARA UN DÍA ESPECIAL</p>
-
+              <p className="script">
+                Tengo algunas palabras bonitas escondidas para ti... ¡Toca cada
+                girasol🌻 y déjate sorprender!
+              </p>
+              <span className="footer-line" />
               <small>HECHO CON MUCHO CARIÑO Y AMOR</small>
             </footer>
           </>
