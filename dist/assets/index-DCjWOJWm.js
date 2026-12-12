@@ -146,21 +146,21 @@ To suppress this warning, you need to explicitly provide the \`palette.${t}Chann
       rgba(120, 70, 65, 0.08) 1px,
       transparent 1px
     )
-  `,backgroundSize:`18px 18px`}),Ep=La(`section`)({position:`relative`,width:`100%`,maxWidth:`430px`,height:`100dvh`,overflow:`hidden`,backgroundImage:`url(${wp})`,backgroundSize:`100% 100%`,backgroundPosition:`center`,backgroundRepeat:`no-repeat`,"@media (min-width: 600px)":{height:`min(100dvh, 900px)`,borderRadius:`8px`,boxShadow:`0 10px 45px rgba(0, 0, 0, 0.2)`}}),Dp=La(`div`)({position:`relative`,width:`100%`,height:`100%`,display:`flex`,flexDirection:`column`,alignItems:`center`}),Op=La(`h1`)({position:`absolute`,top:`22%`,width:`85%`,margin:0,textAlign:`center`,color:`#2c020c`,fontFamily:`'Alex Brush', cursive`,fontSize:`4rem`,fontWeight:400,"@media (max-width: 360px)":{fontSize:`3rem`}}),kp=La(`div`)({position:`absolute`,top:`63%`,left:`50%`,width:`115px`,height:`115px`,transform:`translate(-50%, -50%)`,zIndex:2,cursor:`pointer`,img:{width:`100%`,height:`100%`,objectFit:`contain`},"@media (max-width: 360px)":{width:`95px`,height:`95px`}}),Ap=La(`div`)({width:`100%`,fontFamily:`'Alex Brush', cursive`,textAlign:`left`,margin:0,fontSize:`2rem`,fontWeight:400,lineHeight:1.1,overflowWrap:`anywhere`}),jp=La(`div`)({display:`flex`,fontFamily:`Georgia, serif`,fontSize:`1.7rem`,fontWeight:400,textAlign:`left`,color:`#140106`,margin:0}),Mp=La(`div`)({display:`flex`,position:`absolute`,bottom:`10%`,left:`50%`,transform:`translateX(-50%)`,width:`85%`,flexDirection:`column`,alignItems:`flex-start`,justifyContent:`center`,textAlign:`left`,gap:`5px`,color:`#2c020c`}),Np=La(`div`)({position:`absolute`,top:`50px`,left:`-25%`,transform:`translateX(-50%)`,zIndex:3,display:`flex`,flexDirection:`column`,alignItems:`center`,gap:`5px`,color:`#fff`,pointerEvents:`none`,animation:`fingerAnimation 1.2s ease-in-out infinite`,svg:{fontSize:`48px`,filter:`drop-shadow(0 3px 5px rgba(0,0,0,0.7))`},"@keyframes fingerAnimation":{"0%, 100%":{transform:`translateY(0) scale(1)`},"50%":{transform:`translateY(8px) scale(0.9)`}}}),Pp=La(`span`)({fontFamily:`Georgia, serif`,fontSize:`0.85rem`,fontWeight:600,whiteSpace:`nowrap`,color:`#fff`,textShadow:`0 2px 5px rgba(0,0,0,0.9)`,backgroundColor:`rgba(44, 2, 12, 0.65)`,padding:`5px 12px`,borderRadius:`20px`,letterSpacing:`0.3px`}),Fp=`/assets/sello-Ce5U7-8M.webp`,Ip=({coupleName:e=`José Luis & Norma`,guestName:t,setOpenCard:n})=>{let[r,i]=(0,_.useState)(!1),a=new URLSearchParams(window.location.search),o=t||a.get(`invitado`)?.trim()||`Familia invitada`;return(0,_.useEffect)(()=>{let e=window.setTimeout(()=>{i(!0)},3e3);return()=>window.clearTimeout(e)},[]),(0,B.jsx)(Tp,{children:(0,B.jsx)(Ep,{children:(0,B.jsxs)(Dp,{children:[(0,B.jsx)(Op,{children:e}),(0,B.jsxs)(kp,{onClick:()=>{i(!1),n(!0)},children:[(0,B.jsx)(wf,{component:`img`,src:Fp,alt:`Sello de lacre`}),r&&(0,B.jsxs)(Np,{children:[(0,B.jsx)(Cp,{}),(0,B.jsx)(Pp,{children:`Presiona para abrir`})]})]}),(0,B.jsxs)(Mp,{children:[(0,B.jsx)(jp,{children:`Para:`}),(0,B.jsx)(Ap,{children:o})]})]})})})},Lp=Su((0,B.jsx)(`path`,{d:`M3.8 12.18c-.2-.86-.3-1.76-.3-2.68 0-2.84.99-5.45 2.63-7.5L7.2 3.07C5.82 4.85 5 7.08 5 9.5c0 .88.11 1.74.32 2.56l1.62-1.62L8 11.5 4.5 15 1 11.5l1.06-1.06zm10.05-.56-2.68-5.37c-.37-.74-1.27-1.04-2.01-.67-.75.38-1.05 1.28-.68 2.02l4.81 9.6-3.24.8c-.33.09-.59.33-.7.66L9 19.78l6.19 2.25c.5.17 1.28.02 1.75-.22l5.51-2.75c.89-.45 1.32-1.48 1-2.42l-1.43-4.27c-.27-.82-1.04-1.37-1.9-1.37h-4.56c-.31 0-.62.07-.89.21z`}),`SwipeDown`),Rp={couple:`José Luis y Norma`,dateLabel:`Sábado 19 de diciembre de 2026`,timeLabel:`17:00 h`,churchName:`Iglesia Asamblea de Dios Rayo de Sol`,churchAddress:`Calle Ceibo 1506, Glew, Buenos Aires, Argentina (CP 1856)`,churchMapsUrl:`https://www.google.com/maps/search/?api=1&query=Calle+Ceibo+1506%2C+Glew%2C+Buenos+Aires%2C+Argentina+1856`,venueName:`Local Nor Cinti`,venueAddress:`Calle Manuel Gálvez 4050, Glew, Buenos Aires, Argentina (CP 1856)`,venueMapsUrl:`https://www.google.com/maps/search/?api=1&query=Local+Nor+Cinti%2C+Calle+Manuel+Galvez+4050%2C+Glew%2C+Buenos+Aires%2C+Argentina+1856`,songTitle:`Nuestra canción`,sponsors:[{id:1,title:`Padrinos de alianza`,names:[`Medrin Villca`,`Elsa Alvarado`],image:`/assets/alianza-DHgF_RB3.png`,imagePosition:`right`},{id:2,title:`Padrinos de local`,names:[`Delfin Quispe`,`Isilda Otondo`],image:`/assets/local-CQz5IS97.png`,imagePosition:`left`},{id:3,title:`Padrinos de torta`,names:[`Nicolás Mancilla`,`Lourdes Villca`],image:`/assets/torta-UyvAoAxd.png`,imagePosition:`right`},{id:4,title:`Padrinos de decoracion`,names:[`Walter Moscoso`,`Rosalia Mollo`],image:`/assets/decoracion-QqlUjUYz.png`,imagePosition:`left`},{id:5,title:`Padrinos de decoracion`,names:[`Moises Moscoso`,`Delia Villca`],image:`/assets/decoracion2-BL674UZ6.png`,imagePosition:`right`},{id:6,title:`Padrinos de foto y video`,names:[`Gabriel Marcelo Villca Cruz`],image:`/assets/foto_video-DbAXpNrO.png`,imagePosition:`left`},{id:7,title:`Padrinos de sonido`,names:[`Reynaldo Villca`,`Nancy Pascuale`],image:`/assets/sonido-DDnwuhLU.png`,imagePosition:`right`},{id:8,title:`Padrinos de ministerio de alabanza`,names:[`Braulio Porco Estrada`,`Cirila Mamamni Acuña`],image:`/assets/ministerio-DGuVzbAn.png`,imagePosition:`left`},{id:9,title:`Padrinos de invitacion`,names:[`Heriberto Mamani Acuña`,`Delfina Villca Moscoso`],image:`/assets/invitacion-BHOs_1TW.png`,imagePosition:`right`},{id:10,title:`Padrinos de centro de mesa`,names:[`Tito Vera`,`Rosenda Otondo`],image:`/assets/centro_mesa-DaEIpg_2.png`,imagePosition:`left`},{id:11,title:`Padrinos de suvenirs`,names:[`Cristian Villca Cruz`,`Ana Maria Acarapi`],image:`/assets/suvenirs-C1ylypYA.png`,imagePosition:`right`},{id:12,title:`Madrina de belleza`,names:[`Yanet Otondo`],image:`/assets/belleza-4Kqs-8i3.png`,imagePosition:`left`}],gallery:[{src:`/assets/g1-C48fY_Ao.png`,alt:`Imagen 1`},{src:`/assets/g2-Rg00WizR.png`,alt:`Imagen 2`},{src:`/assets/g3-eZ4NKqJD.png`,alt:`Imagen 3`},{src:`/assets/g4-DRtsJqqY.png`,alt:`Imagen 4`},{src:`/assets/g5-cyC0cEx3.png`,alt:`Imagen 5`},{src:`/assets/g6-404calrM.png`,alt:`Imagen 6`}]},zp=W(wf)({width:`100%`,minHeight:`100dvh`,display:`flex`,justifyContent:`center`,alignItems:`center`,backgroundColor:`#e9ded4`,backgroundImage:`radial-gradient(circle, rgba(120,70,65,0.08) 1px, transparent 1px)`,backgroundSize:`18px 18px`}),Bp=W(wf)({position:`relative`,width:`100%`,maxWidth:`430px`,height:`100dvh`,overflow:`hidden`,backgroundColor:`#1b1012`,"@media (min-width: 600px)":{height:`min(100dvh, 900px)`,borderRadius:`8px`,boxShadow:`0 10px 45px rgba(0,0,0,0.2)`}}),Vp=W(`img`)({position:`absolute`,inset:0,width:`100%`,height:`100%`,objectFit:`cover`,objectPosition:`center`}),Hp=W(wf)({position:`absolute`,inset:0,background:`linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.25) 45%, rgba(0,0,0,0.65))`}),Up=W(wf)({position:`absolute`,inset:0,zIndex:1,display:`flex`,flexDirection:`column`,alignItems:`center`,justifyContent:`flex-end`,padding:`15px`,textAlign:`center`,color:`#fff`,gap:`12px`}),Wp=W(nf)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`12px`,fontFamily:`Georgia, serif`,fontSize:`0.85rem`,letterSpacing:`4px`,fontWeight:600,color:`#f2ce03`,span:{width:`28px`,height:`1px`,backgroundColor:`#e8c6b0`}});W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`2.6rem`,color:`#f5d9d0`,lineHeight:1.2});var Gp=W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`3rem`,fontWeight:400,lineHeight:1.1,color:`#4A0718`,WebkitTextStroke:`0.8px #D4AF37`,textShadow:`
+  `,backgroundSize:`18px 18px`}),Ep=La(`section`)({position:`relative`,width:`100%`,maxWidth:`430px`,height:`100dvh`,overflow:`hidden`,backgroundImage:`url(${wp})`,backgroundSize:`100% 100%`,backgroundPosition:`center`,backgroundRepeat:`no-repeat`,"@media (min-width: 600px)":{height:`min(100dvh, 900px)`,borderRadius:`8px`,boxShadow:`0 10px 45px rgba(0, 0, 0, 0.2)`}}),Dp=La(`div`)({position:`relative`,width:`100%`,height:`100%`,display:`flex`,flexDirection:`column`,alignItems:`center`}),Op=La(`h1`)({position:`absolute`,top:`22%`,width:`85%`,margin:0,textAlign:`center`,color:`#2c020c`,fontFamily:`'Alex Brush', cursive`,fontSize:`4rem`,fontWeight:400,"@media (max-width: 360px)":{fontSize:`3rem`}}),kp=La(`div`)({position:`absolute`,top:`63%`,left:`50%`,width:`115px`,height:`115px`,transform:`translate(-50%, -50%)`,zIndex:2,cursor:`pointer`,img:{width:`100%`,height:`100%`,objectFit:`contain`},"@media (max-width: 360px)":{width:`95px`,height:`95px`}}),Ap=La(`div`)({width:`100%`,fontFamily:`'Alex Brush', cursive`,textAlign:`left`,margin:0,fontSize:`2rem`,fontWeight:400,lineHeight:1.1,overflowWrap:`anywhere`}),jp=La(`div`)({display:`flex`,fontFamily:`Georgia, serif`,fontSize:`1.7rem`,fontWeight:400,textAlign:`left`,color:`#140106`,margin:0}),Mp=La(`div`)({display:`flex`,position:`absolute`,bottom:`10%`,left:`50%`,transform:`translateX(-50%)`,width:`85%`,flexDirection:`column`,alignItems:`flex-start`,justifyContent:`center`,textAlign:`left`,gap:`5px`,color:`#2c020c`}),Np=La(`div`)({position:`absolute`,top:`50px`,left:`-25%`,transform:`translateX(-50%)`,zIndex:3,display:`flex`,flexDirection:`column`,alignItems:`center`,gap:`5px`,color:`#fff`,pointerEvents:`none`,animation:`fingerAnimation 1.2s ease-in-out infinite`,svg:{fontSize:`48px`,filter:`drop-shadow(0 3px 5px rgba(0,0,0,0.7))`},"@keyframes fingerAnimation":{"0%, 100%":{transform:`translateY(0) scale(1)`},"50%":{transform:`translateY(8px) scale(0.9)`}}}),Pp=La(`span`)({fontFamily:`Georgia, serif`,fontSize:`0.85rem`,fontWeight:600,whiteSpace:`nowrap`,color:`#fff`,textShadow:`0 2px 5px rgba(0,0,0,0.9)`,backgroundColor:`rgba(44, 2, 12, 0.65)`,padding:`5px 12px`,borderRadius:`20px`,letterSpacing:`0.3px`}),Fp=`/assets/sello-Ce5U7-8M.webp`,Ip=({coupleName:e=`José Luis & Norma`,guestName:t,setOpenCard:n})=>{let[r,i]=(0,_.useState)(!1),a=new URLSearchParams(window.location.search),o=t||a.get(`invitado`)?.trim()||`Familia invitada`;return(0,_.useEffect)(()=>{let e=window.setTimeout(()=>{i(!0)},3e3);return()=>window.clearTimeout(e)},[]),(0,B.jsx)(Tp,{children:(0,B.jsx)(Ep,{children:(0,B.jsxs)(Dp,{children:[(0,B.jsx)(Op,{children:e}),(0,B.jsxs)(kp,{onClick:()=>{i(!1),n(!0)},children:[(0,B.jsx)(wf,{component:`img`,src:Fp,alt:`Sello de lacre`}),r&&(0,B.jsxs)(Np,{children:[(0,B.jsx)(Cp,{}),(0,B.jsx)(Pp,{children:`Presiona para abrir`})]})]}),(0,B.jsxs)(Mp,{children:[(0,B.jsx)(jp,{children:`Para:`}),(0,B.jsx)(Ap,{children:o})]})]})})})},Lp=Su((0,B.jsx)(`path`,{d:`M3.8 12.18c-.2-.86-.3-1.76-.3-2.68 0-2.84.99-5.45 2.63-7.5L7.2 3.07C5.82 4.85 5 7.08 5 9.5c0 .88.11 1.74.32 2.56l1.62-1.62L8 11.5 4.5 15 1 11.5l1.06-1.06zm10.05-.56-2.68-5.37c-.37-.74-1.27-1.04-2.01-.67-.75.38-1.05 1.28-.68 2.02l4.81 9.6-3.24.8c-.33.09-.59.33-.7.66L9 19.78l6.19 2.25c.5.17 1.28.02 1.75-.22l5.51-2.75c.89-.45 1.32-1.48 1-2.42l-1.43-4.27c-.27-.82-1.04-1.37-1.9-1.37h-4.56c-.31 0-.62.07-.89.21z`}),`SwipeDown`),Rp=`/assets/alianza-CpSDxmgy.png`,zp=`/assets/local-CQz5IS97.png`,Bp=`/assets/torta-UyvAoAxd.png`,Vp=`/assets/decoracion-QqlUjUYz.png`,Hp=`/assets/decoracion2-CHahgOWe.png`,Up=`/assets/foto_video-DbAXpNrO.png`,Wp=`/assets/sonido-DDnwuhLU.png`,Gp=`/assets/ministerio-DGuVzbAn.png`,Kp=`/assets/invitacion-BHOs_1TW.png`,qp=`/assets/centro_mesa-DaEIpg_2.png`,Jp=`/assets/suvenirs-C1ylypYA.png`,Yp=`/assets/belleza-4Kqs-8i3.png`,Xp={couple:`José Luis y Norma`,dateLabel:`Sábado 19 de diciembre de 2026`,timeLabel:`17:00 h`,churchName:`Iglesia Asamblea de Dios Rayo de Sol`,churchAddress:`Calle Ceibo 1506, Glew, Buenos Aires, Argentina (CP 1856)`,churchMapsUrl:`https://www.google.com/maps/search/?api=1&query=Calle+Ceibo+1506%2C+Glew%2C+Buenos+Aires%2C+Argentina+1856`,venueName:`Local Nor Cinti`,venueAddress:`Calle Manuel Gálvez 4050, Glew, Buenos Aires, Argentina (CP 1856)`,venueMapsUrl:`https://www.google.com/maps/search/?api=1&query=Local+Nor+Cinti%2C+Calle+Manuel+Galvez+4050%2C+Glew%2C+Buenos+Aires%2C+Argentina+1856`,songTitle:`Nuestra canción`,sponsors:[{id:1,title:`Padrinos de alianza`,names:[`Medrin Villca`,`Elsa Alvarado`],image:Rp,imagePosition:`right`},{id:2,title:`Padrinos de local`,names:[`Delfin Quispe`,`Isilda Otondo`],image:zp,imagePosition:`left`},{id:3,title:`Padrinos de torta`,names:[`Nicolás Mancilla`,`Lourdes Villca`],image:Bp,imagePosition:`right`},{id:4,title:`Padrinos de decoracion`,names:[`Walter Moscoso`,`Rosalia Mollo`],image:Vp,imagePosition:`left`},{id:5,title:`Padrinos de decoracion`,names:[`Moises Moscoso`,`Delia Villca`],image:Hp,imagePosition:`right`},{id:6,title:`Padrinos de foto y video`,names:[`Gabriel Marcelo Villca Cruz`],image:Up,imagePosition:`left`},{id:7,title:`Padrinos de sonido`,names:[`Reynaldo Villca`,`Nancy Pascuale`],image:Wp,imagePosition:`right`},{id:8,title:`Padrinos de ministerio de alabanza`,names:[`Braulio Porco Estrada`,`Cirila Mamamni Acuña`],image:Gp,imagePosition:`left`},{id:9,title:`Padrinos de invitacion`,names:[`Heriberto Mamani Acuña`,`Delfina Villca Moscoso`],image:Kp,imagePosition:`right`},{id:10,title:`Padrinos de centro de mesa`,names:[`Tito Vera`,`Rosenda Otondo`],image:qp,imagePosition:`left`},{id:11,title:`Padrinos de suvenirs`,names:[`Cristian Villca Cruz`,`Ana Maria Acarapi`],image:Jp,imagePosition:`right`},{id:12,title:`Madrina de belleza`,names:[`Yanet Otondo`],image:Yp,imagePosition:`left`}],gallery:[{src:`/assets/g1-C48fY_Ao.png`,alt:`Imagen 1`},{src:`/assets/g2-Rg00WizR.png`,alt:`Imagen 2`},{src:`/assets/g3-eZ4NKqJD.png`,alt:`Imagen 3`},{src:`/assets/g4-DRtsJqqY.png`,alt:`Imagen 4`},{src:`/assets/g5-cyC0cEx3.png`,alt:`Imagen 5`},{src:`/assets/g6-404calrM.png`,alt:`Imagen 6`},{src:`/assets/g7-BUZ6WJpU.png`,alt:`Imagen 7`},{src:`/assets/g8-BzpmjC34.png`,alt:`Imagen 8`},{src:`/assets/g10-rxMLDPHD.png`,alt:`Imagen 10`},{src:`/assets/g11-Ydj5n1z5.png`,alt:`Imagen 11`}]},Zp=W(wf)({width:`100%`,minHeight:`100dvh`,display:`flex`,justifyContent:`center`,alignItems:`center`,backgroundColor:`#e9ded4`,backgroundImage:`radial-gradient(circle, rgba(120,70,65,0.08) 1px, transparent 1px)`,backgroundSize:`18px 18px`}),Qp=W(wf)({position:`relative`,width:`100%`,maxWidth:`430px`,height:`100dvh`,overflow:`hidden`,backgroundColor:`#1b1012`,"@media (min-width: 600px)":{height:`min(100dvh, 900px)`,borderRadius:`8px`,boxShadow:`0 10px 45px rgba(0,0,0,0.2)`}}),$p=W(`img`)({position:`absolute`,inset:0,width:`100%`,height:`100%`,objectFit:`cover`,objectPosition:`center`}),em=W(wf)({position:`absolute`,inset:0,background:`linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.25) 45%, rgba(0,0,0,0.65))`}),tm=W(wf)({position:`absolute`,inset:0,zIndex:1,display:`flex`,flexDirection:`column`,alignItems:`center`,justifyContent:`flex-end`,padding:`15px`,textAlign:`center`,color:`#fff`,gap:`12px`}),nm=W(nf)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`12px`,fontFamily:`Georgia, serif`,fontSize:`0.85rem`,letterSpacing:`4px`,fontWeight:600,color:`#f2ce03`,span:{width:`28px`,height:`1px`,backgroundColor:`#e8c6b0`}});W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`2.6rem`,color:`#f5d9d0`,lineHeight:1.2});var rm=W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`3rem`,fontWeight:400,lineHeight:1.1,color:`#4A0718`,WebkitTextStroke:`0.8px #D4AF37`,textShadow:`
     0 0 2px #FFF2B0,
     0 0 5px rgba(212, 175, 55, 0.8),
     1px 2px 4px rgba(0, 0, 0, 0.45)
-  `,"@media (max-width: 360px)":{fontSize:`3rem`}}),Kp=W(wf)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`12px`,color:`#f0c9b6`,span:{width:`55px`,height:`1px`,backgroundColor:`#f0c9b6`}}),qp=W(nf)({fontFamily:`Georgia, serif`,fontSize:`1rem`,letterSpacing:`2px`,color:`#efc805`,marginBottom:`12px`}),Jp=W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`1.7rem`,lineHeight:1.1,color:`#f5d9d0`}),Yp=W(nf)({maxWidth:`330px`,fontFamily:`Georgia, serif`,fontSize:`0.85rem`,lineHeight:1.7,color:`#fff`,marginTop:`5px`});W(If)({marginTop:`18px`,padding:`12px 24px`,borderRadius:`30px`,border:`1px solid rgba(255,255,255,0.8)`,color:`#fff`,backgroundColor:`rgba(80, 10, 25, 0.55)`,fontFamily:`Georgia, serif`,fontSize:`0.8rem`,letterSpacing:`1px`,textTransform:`none`,display:`flex`,gap:`12px`,"&:hover":{backgroundColor:`#6b172d`},"&:disabled":{color:`#fff`,opacity:.7}});var Xp=W(nf)({left:0,width:`100%`,zIndex:2,textAlign:`center`,fontFamily:`Georgia, serif`,fontSize:`0.65rem`,letterSpacing:`4px`,color:`#fff`}),Zp=W(wf)({position:`absolute`,top:`72%`,left:`50%`,transform:`translateX(-50%)`,zIndex:3,display:`flex`,flexDirection:`column`,alignItems:`center`,justifyContent:`center`,gap:`8px`,width:`100%`,color:`#fff`,pointerEvents:`none`}),Qp=W(wf)({display:`flex`,alignItems:`center`,justifyContent:`center`,animation:`swipeAnimation 1.3s ease-in-out infinite`,svg:{fontSize:`55px`,filter:`drop-shadow(0 3px 8px rgba(0,0,0,0.7))`},"@keyframes swipeAnimation":{"0%, 100%":{transform:`translateY(-8px)`,opacity:.7},"50%":{transform:`translateY(12px)`,opacity:1}}}),$p=W(nf)({fontFamily:`Georgia, serif`,fontSize:`0.95rem`,fontWeight:600,letterSpacing:`1px`,textAlign:`center`,color:`#fff`,textShadow:`0 2px 8px rgba(0,0,0,0.9)`,animation:`messageEntrance 0.8s ease-out both`,"@keyframes messageEntrance":{from:{opacity:0,transform:`translateY(-8px)`},to:{opacity:1,transform:`translateY(0)`}}});W(wf)({position:`relative`,width:`140px`,height:`85px`,marginBottom:`10px`,animation:`ringsEntrance 1.5s ease-out both`,".ring":{position:`absolute`,top:`5px`,width:`62px`,height:`62px`,borderRadius:`50%`,background:`transparent`,border:`none`,boxShadow:`
+  `,"@media (max-width: 360px)":{fontSize:`3rem`}}),im=W(wf)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`12px`,color:`#f0c9b6`,span:{width:`55px`,height:`1px`,backgroundColor:`#f0c9b6`}}),am=W(nf)({fontFamily:`Georgia, serif`,fontSize:`1rem`,letterSpacing:`2px`,color:`#efc805`,marginBottom:`12px`}),om=W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`1.7rem`,lineHeight:1.1,color:`#f5d9d0`}),sm=W(nf)({maxWidth:`330px`,fontFamily:`Georgia, serif`,fontSize:`0.85rem`,lineHeight:1.7,color:`#fff`,marginTop:`5px`});W(If)({marginTop:`18px`,padding:`12px 24px`,borderRadius:`30px`,border:`1px solid rgba(255,255,255,0.8)`,color:`#fff`,backgroundColor:`rgba(80, 10, 25, 0.55)`,fontFamily:`Georgia, serif`,fontSize:`0.8rem`,letterSpacing:`1px`,textTransform:`none`,display:`flex`,gap:`12px`,"&:hover":{backgroundColor:`#6b172d`},"&:disabled":{color:`#fff`,opacity:.7}});var cm=W(nf)({left:0,width:`100%`,zIndex:2,textAlign:`center`,fontFamily:`Georgia, serif`,fontSize:`0.65rem`,letterSpacing:`4px`,color:`#fff`}),lm=W(wf)({position:`absolute`,top:`72%`,left:`50%`,transform:`translateX(-50%)`,zIndex:3,display:`flex`,flexDirection:`column`,alignItems:`center`,justifyContent:`center`,gap:`8px`,width:`100%`,color:`#fff`,pointerEvents:`none`}),um=W(wf)({display:`flex`,alignItems:`center`,justifyContent:`center`,animation:`swipeAnimation 1.3s ease-in-out infinite`,svg:{fontSize:`55px`,filter:`drop-shadow(0 3px 8px rgba(0,0,0,0.7))`},"@keyframes swipeAnimation":{"0%, 100%":{transform:`translateY(-8px)`,opacity:.7},"50%":{transform:`translateY(12px)`,opacity:1}}}),dm=W(nf)({fontFamily:`Georgia, serif`,fontSize:`0.95rem`,fontWeight:600,letterSpacing:`1px`,textAlign:`center`,color:`#fff`,textShadow:`0 2px 8px rgba(0,0,0,0.9)`,animation:`messageEntrance 0.8s ease-out both`,"@keyframes messageEntrance":{from:{opacity:0,transform:`translateY(-8px)`},to:{opacity:1,transform:`translateY(0)`}}});W(wf)({position:`relative`,width:`140px`,height:`85px`,marginBottom:`10px`,animation:`ringsEntrance 1.5s ease-out both`,".ring":{position:`absolute`,top:`5px`,width:`62px`,height:`62px`,borderRadius:`50%`,background:`transparent`,border:`none`,boxShadow:`
     0 0 5px rgba(255, 230, 140, 0.9),
     0 0 12px rgba(218, 165, 32, 0.75),
     0 0 20px rgba(218, 165, 32, 0.4)
-  `,filter:`brightness(1.15) saturate(1.2)`,"&::before":{content:`""`,position:`absolute`,inset:0,borderRadius:`50%`,padding:`7px`,background:`linear-gradient(135deg, #fffbe0 0%, #f5d76e 15%, #d4a017 35%, #fff5c4 50%, #a66b08 70%, #ffe88a 85%, #fffbe0 100%)`,WebkitMask:`linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)`,WebkitMaskComposite:`xor`,maskComposite:`exclude`}},".ring-one":{left:`16px`,zIndex:2,animation:`ringOne 3s ease-in-out infinite`},".ring-two":{right:`16px`,zIndex:1,animation:`ringTwo 3s ease-in-out infinite`},"@keyframes ringsEntrance":{from:{opacity:0,transform:`scale(0.5)`},to:{opacity:1,transform:`scale(1)`}},"@keyframes ringOne":{"0%, 100%":{transform:`translateY(0) rotate(-15deg)`},"50%":{transform:`translateY(-4px) rotate(-10deg)`}},"@keyframes ringTwo":{"0%, 100%":{transform:`translateY(0) rotate(15deg)`},"50%":{transform:`translateY(4px) rotate(20deg)`}}});function em({image:e=`/images/weddingpicture.png`,nombreInvitado:t=`Familia invitada`}){let[n,r]=(0,_.useState)(!1);(0,_.useEffect)(()=>{let e=window.setTimeout(()=>{r(!0)},3e3);return()=>window.clearTimeout(e)},[]);let i=()=>{r(!1)};return(0,B.jsx)(zp,{children:(0,B.jsxs)(Bp,{id:`inicio`,onTouchStart:i,onWheel:e=>{e.deltaY>0&&i()},children:[(0,B.jsx)(Vp,{src:e,alt:`Decoración romántica de boda`}),(0,B.jsx)(Hp,{}),(0,B.jsxs)(Up,{children:[(0,B.jsxs)(Wp,{children:[(0,B.jsx)(`span`,{}),`NOS CASAMOS`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(Gp,{children:Rp.couple}),(0,B.jsxs)(Kp,{children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:16}),(0,B.jsx)(`span`,{})]}),(0,B.jsxs)(Jp,{children:[(0,B.jsx)(`span`,{children:t}),`.`]}),(0,B.jsx)(Yp,{children:`Tenemos el honor de invitarte a compartir con nosotros uno de los momentos más especiales de nuestras vidas.`}),(0,B.jsx)(qp,{children:Rp.dateLabel}),(0,B.jsx)(Xp,{children:`LA CUENTA REGRESIVA COMIENZA`}),(0,B.jsx)(sm,{})]}),n&&(0,B.jsxs)(Zp,{children:[(0,B.jsx)(Qp,{children:(0,B.jsx)(Lp,{})}),(0,B.jsx)($p,{children:`Desliza hacia abajo`})]})]})})}var tm=W(wf)({display:`flex`,justifyContent:`center`,alignItems:`center`,gap:`12px`,width:`100%`,flexWrap:`wrap`,"@media (max-width: 360px)":{gap:`7px`}}),nm=W(wf)({display:`flex`,flexDirection:`column`,alignItems:`center`,justifyContent:`center`,minWidth:`65px`,padding:`3px 0px`,border:`1px solid #D4AF37`,borderRadius:`10px`,backgroundColor:`rgba(74, 7, 24, 0.75)`,boxShadow:`0 3px 12px rgba(212, 175, 55, 0.2)`}),rm=W(nf)({fontFamily:`Georgia, serif`,fontSize:`1.3rem`,fontWeight:600,color:`#F5D76E`,lineHeight:1.2}),im=W(nf)({fontFamily:`Georgia, serif`,fontSize:`0.45rem`,color:`#FFF5C4`,letterSpacing:`1px`,textTransform:`uppercase`}),am=new Date(`2026-12-19T19:00:00-03:00`);function om(){let e=Math.max(0,am.getTime()-Date.now());return{days:Math.floor(e/864e5),hours:Math.floor(e/36e5%24),minutes:Math.floor(e/6e4%60),seconds:Math.floor(e/1e3%60)}}function sm(){let[e,t]=(0,_.useState)(om);(0,_.useEffect)(()=>{let e=window.setInterval(()=>{t(om())},1e3);return()=>window.clearInterval(e)},[]);let n=[[`Días`,e.days],[`Horas`,e.hours],[`Minutos`,e.minutes],[`Segundos`,e.seconds]];return(0,B.jsx)(tm,{"aria-label":`Cuenta regresiva`,children:n.map(([e,t])=>(0,B.jsxs)(nm,{children:[(0,B.jsx)(rm,{children:String(t).padStart(2,`0`)}),(0,B.jsx)(im,{children:e})]},e))})}var cm=W(wf)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`14px`,width:`100%`,maxWidth:`280px`,margin:`5px auto`,".divider-line":{flex:1,height:`1px`,background:`linear-gradient(90deg, transparent, #D4AF37, #B8860B)`},".divider-line:last-child":{background:`linear-gradient(90deg, #B8860B, #D4AF37, transparent)`},".divider-heart":{color:`#74394A`,display:`flex`,alignItems:`center`,justifyContent:`center`,animation:`heartBeat 1.3s ease-in-out infinite`,transformOrigin:`center`,filter:`drop-shadow(0 1px 3px rgba(116, 57, 74, 0.25))`},"@keyframes heartBeat":{"0%, 100%":{transform:`scale(1)`},"15%":{transform:`scale(1.2)`},"30%":{transform:`scale(1)`},"45%":{transform:`scale(1.15)`},"60%":{transform:`scale(1)`}},"@media (prefers-reduced-motion: reduce)":{".divider-heart":{animation:`none`}}}),lm=({width:e=`280px`,size:t=22})=>(0,B.jsxs)(cm,{sx:{maxWidth:e},children:[(0,B.jsx)(`span`,{className:`divider-line`}),(0,B.jsx)(`span`,{className:`divider-heart`,children:(0,B.jsx)(dr,{size:t,fill:`currentColor`,strokeWidth:1.5})}),(0,B.jsx)(`span`,{className:`divider-line`})]}),um=W(wf)({width:`100%`,maxWidth:`650px`,margin:`15px auto`,padding:`8px 24px`,textAlign:`center`,".verse-decoration":{color:`#8f6806`,fontSize:`24px`,marginBottom:`16px`},".verse-text":{fontFamily:`'Cormorant Garamond', serif`,fontSize:`clamp(20px, 4vw, 27px)`,lineHeight:1.6,fontStyle:`italic`,color:`#380514`,margin:0},".verse-reference":{marginTop:`20px`,color:`#8f6806`,fontSize:`13px`,fontWeight:600,letterSpacing:`2px`,textTransform:`uppercase`}}),dm=({frase:e,cita:t})=>(0,B.jsxs)(um,{children:[(0,B.jsxs)(`p`,{className:`verse-text`,children:[`"`,e,`"`]}),(0,B.jsx)(`p`,{className:`verse-reference`,children:t})]}),fm=W(wf)({width:`100%`,maxWidth:`420px`,margin:`13px auto`,padding:`15px 10px`,textAlign:`center`,borderRadius:`18px`,boxShadow:`0 6px 18px rgba(56, 7, 21, 0.10)`,background:`rgba(255, 255, 255, 0.25)`,".counselors-title":{fontFamily:`'Cormorant Garamond', serif`,fontSize:`22px`,fontWeight:600,color:`#380715`,letterSpacing:`1px`,margin:`0 0 12px`},".counselors-divider":{display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`12px`,maxWidth:`180px`,margin:`0 auto 22px`,color:`#b38105`,"& span":{flex:1,height:`1px`,background:`#D4AF37`}},".counselors-image":{width:`190px`,height:`190px`,margin:`0 auto 20px`,overflow:`hidden`,borderRadius:`50%`,border:`3px solid #D4AF37`,padding:`5px`,boxShadow:`
+  `,filter:`brightness(1.15) saturate(1.2)`,"&::before":{content:`""`,position:`absolute`,inset:0,borderRadius:`50%`,padding:`7px`,background:`linear-gradient(135deg, #fffbe0 0%, #f5d76e 15%, #d4a017 35%, #fff5c4 50%, #a66b08 70%, #ffe88a 85%, #fffbe0 100%)`,WebkitMask:`linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)`,WebkitMaskComposite:`xor`,maskComposite:`exclude`}},".ring-one":{left:`16px`,zIndex:2,animation:`ringOne 3s ease-in-out infinite`},".ring-two":{right:`16px`,zIndex:1,animation:`ringTwo 3s ease-in-out infinite`},"@keyframes ringsEntrance":{from:{opacity:0,transform:`scale(0.5)`},to:{opacity:1,transform:`scale(1)`}},"@keyframes ringOne":{"0%, 100%":{transform:`translateY(0) rotate(-15deg)`},"50%":{transform:`translateY(-4px) rotate(-10deg)`}},"@keyframes ringTwo":{"0%, 100%":{transform:`translateY(0) rotate(15deg)`},"50%":{transform:`translateY(4px) rotate(20deg)`}}});function fm({image:e=`/images/weddingpicture.png`,nombreInvitado:t=`Familia invitada`}){let[n,r]=(0,_.useState)(!1);(0,_.useEffect)(()=>{let e=window.setTimeout(()=>{r(!0)},3e3);return()=>window.clearTimeout(e)},[]);let i=()=>{r(!1)};return(0,B.jsx)(Zp,{children:(0,B.jsxs)(Qp,{id:`inicio`,onTouchStart:i,onWheel:e=>{e.deltaY>0&&i()},children:[(0,B.jsx)($p,{src:e,alt:`Decoración romántica de boda`}),(0,B.jsx)(em,{}),(0,B.jsxs)(tm,{children:[(0,B.jsxs)(nm,{children:[(0,B.jsx)(`span`,{}),`NOS CASAMOS`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(rm,{children:Xp.couple}),(0,B.jsxs)(im,{children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:16}),(0,B.jsx)(`span`,{})]}),(0,B.jsxs)(om,{children:[(0,B.jsx)(`span`,{children:t}),`.`]}),(0,B.jsx)(sm,{children:`Tenemos el honor de invitarte a compartir con nosotros uno de los momentos más especiales de nuestras vidas.`}),(0,B.jsx)(am,{children:Xp.dateLabel}),(0,B.jsx)(cm,{children:`LA CUENTA REGRESIVA COMIENZA`}),(0,B.jsx)(ym,{})]}),n&&(0,B.jsxs)(lm,{children:[(0,B.jsx)(um,{children:(0,B.jsx)(Lp,{})}),(0,B.jsx)(dm,{children:`Desliza hacia abajo`})]})]})})}var pm=W(wf)({display:`flex`,justifyContent:`center`,alignItems:`center`,gap:`12px`,width:`100%`,flexWrap:`wrap`,"@media (max-width: 360px)":{gap:`7px`}}),mm=W(wf)({display:`flex`,flexDirection:`column`,alignItems:`center`,justifyContent:`center`,minWidth:`65px`,padding:`3px 0px`,border:`1px solid #D4AF37`,borderRadius:`10px`,backgroundColor:`rgba(74, 7, 24, 0.75)`,boxShadow:`0 3px 12px rgba(212, 175, 55, 0.2)`}),hm=W(nf)({fontFamily:`Georgia, serif`,fontSize:`1.3rem`,fontWeight:600,color:`#F5D76E`,lineHeight:1.2}),gm=W(nf)({fontFamily:`Georgia, serif`,fontSize:`0.45rem`,color:`#FFF5C4`,letterSpacing:`1px`,textTransform:`uppercase`}),_m=new Date(`2026-12-19T19:00:00-03:00`);function vm(){let e=Math.max(0,_m.getTime()-Date.now());return{days:Math.floor(e/864e5),hours:Math.floor(e/36e5%24),minutes:Math.floor(e/6e4%60),seconds:Math.floor(e/1e3%60)}}function ym(){let[e,t]=(0,_.useState)(vm);(0,_.useEffect)(()=>{let e=window.setInterval(()=>{t(vm())},1e3);return()=>window.clearInterval(e)},[]);let n=[[`Días`,e.days],[`Horas`,e.hours],[`Minutos`,e.minutes],[`Segundos`,e.seconds]];return(0,B.jsx)(pm,{"aria-label":`Cuenta regresiva`,children:n.map(([e,t])=>(0,B.jsxs)(mm,{children:[(0,B.jsx)(hm,{children:String(t).padStart(2,`0`)}),(0,B.jsx)(gm,{children:e})]},e))})}var bm=W(wf)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`14px`,width:`100%`,maxWidth:`280px`,margin:`5px auto`,".divider-line":{flex:1,height:`1px`,background:`linear-gradient(90deg, transparent, #D4AF37, #B8860B)`},".divider-line:last-child":{background:`linear-gradient(90deg, #B8860B, #D4AF37, transparent)`},".divider-heart":{color:`#74394A`,display:`flex`,alignItems:`center`,justifyContent:`center`,animation:`heartBeat 1.3s ease-in-out infinite`,transformOrigin:`center`,filter:`drop-shadow(0 1px 3px rgba(116, 57, 74, 0.25))`},"@keyframes heartBeat":{"0%, 100%":{transform:`scale(1)`},"15%":{transform:`scale(1.2)`},"30%":{transform:`scale(1)`},"45%":{transform:`scale(1.15)`},"60%":{transform:`scale(1)`}},"@media (prefers-reduced-motion: reduce)":{".divider-heart":{animation:`none`}}}),xm=({width:e=`280px`,size:t=22})=>(0,B.jsxs)(bm,{sx:{maxWidth:e},children:[(0,B.jsx)(`span`,{className:`divider-line`}),(0,B.jsx)(`span`,{className:`divider-heart`,children:(0,B.jsx)(dr,{size:t,fill:`currentColor`,strokeWidth:1.5})}),(0,B.jsx)(`span`,{className:`divider-line`})]}),Sm=W(wf)({width:`100%`,maxWidth:`650px`,margin:`15px auto`,padding:`8px 24px`,textAlign:`center`,".verse-decoration":{color:`#8f6806`,fontSize:`24px`,marginBottom:`16px`},".verse-text":{fontFamily:`'Cormorant Garamond', serif`,fontSize:`clamp(20px, 4vw, 27px)`,lineHeight:1.6,fontStyle:`italic`,color:`#380514`,margin:0},".verse-reference":{marginTop:`20px`,color:`#8f6806`,fontSize:`13px`,fontWeight:600,letterSpacing:`2px`,textTransform:`uppercase`}}),Cm=({frase:e,cita:t})=>(0,B.jsxs)(Sm,{children:[(0,B.jsxs)(`p`,{className:`verse-text`,children:[`"`,e,`"`]}),(0,B.jsx)(`p`,{className:`verse-reference`,children:t})]}),wm=W(wf)({width:`100%`,maxWidth:`420px`,margin:`13px auto`,padding:`15px 10px`,textAlign:`center`,borderRadius:`18px`,boxShadow:`0 6px 18px rgba(56, 7, 21, 0.10)`,background:`rgba(255, 255, 255, 0.25)`,".counselors-title":{fontFamily:`'Cormorant Garamond', serif`,fontSize:`22px`,fontWeight:600,color:`#380715`,letterSpacing:`1px`,margin:`0 0 12px`},".counselors-divider":{display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`12px`,maxWidth:`180px`,margin:`0 auto 22px`,color:`#b38105`,"& span":{flex:1,height:`1px`,background:`#D4AF37`}},".counselors-image":{width:`190px`,height:`190px`,margin:`0 auto 20px`,overflow:`hidden`,borderRadius:`50%`,border:`3px solid #D4AF37`,padding:`5px`,boxShadow:`
       0 8px 20px rgba(56, 7, 21, 0.20),
       0 3px 8px rgba(212, 175, 55, 0.18)
-    `,cursor:`pointer`,transition:`transform 0.3s ease, box-shadow 0.3s ease`,"&:hover":{transform:`translateY(-4px)`,boxShadow:`0 13px 28px rgba(56, 7, 21, 0.25)`},"& img":{width:`100%`,height:`100%`,objectFit:`cover`,borderRadius:`50%`,display:`block`}},".counselors-names":{color:`#3e0716`,"& p":{fontFamily:`'Cormorant Garamond', serif`,fontSize:`25px`,fontWeight:600,margin:`5px 0`}}}),pm=W(`div`)({position:`fixed`,inset:0,zIndex:9999,display:`flex`,alignItems:`center`,justifyContent:`center`,padding:`20px`,background:`rgba(20, 5, 10, 0.78)`,backdropFilter:`blur(6px)`,animation:`counselorsModalFadeIn 0.25s ease`,"@keyframes counselorsModalFadeIn":{from:{opacity:0},to:{opacity:1}}}),mm=W(`div`)({position:`relative`,width:`100%`,maxWidth:`520px`,maxHeight:`90dvh`,overflowY:`auto`,padding:`22px`,boxSizing:`border-box`,borderRadius:`24px`,background:`#fae2fa`,boxShadow:`
+    `,cursor:`pointer`,transition:`transform 0.3s ease, box-shadow 0.3s ease`,"&:hover":{transform:`translateY(-4px)`,boxShadow:`0 13px 28px rgba(56, 7, 21, 0.25)`},"& img":{width:`100%`,height:`100%`,objectFit:`cover`,borderRadius:`50%`,display:`block`}},".counselors-names":{color:`#3e0716`,"& p":{fontFamily:`'Cormorant Garamond', serif`,fontSize:`25px`,fontWeight:600,margin:`5px 0`}}}),Tm=W(`div`)({position:`fixed`,inset:0,zIndex:9999,display:`flex`,alignItems:`center`,justifyContent:`center`,padding:`20px`,background:`rgba(20, 5, 10, 0.78)`,backdropFilter:`blur(6px)`,animation:`counselorsModalFadeIn 0.25s ease`,"@keyframes counselorsModalFadeIn":{from:{opacity:0},to:{opacity:1}}}),Em=W(`div`)({position:`relative`,width:`100%`,maxWidth:`520px`,maxHeight:`90dvh`,overflowY:`auto`,padding:`22px`,boxSizing:`border-box`,borderRadius:`24px`,background:`#fae2fa`,boxShadow:`
     0 25px 60px rgba(0, 0, 0, 0.35),
     0 8px 20px rgba(0, 0, 0, 0.18)
-  `,textAlign:`center`,animation:`counselorsModalScaleIn 0.25s ease`,"@keyframes counselorsModalScaleIn":{from:{opacity:0,transform:`scale(0.94) translateY(10px)`},to:{opacity:1,transform:`scale(1) translateY(0)`}},"@media (max-width: 480px)":{padding:`16px`,borderRadius:`20px`,maxHeight:`88dvh`}}),hm=W(`button`)({position:`absolute`,top:`12px`,right:`12px`,zIndex:2,width:`40px`,height:`40px`,display:`flex`,alignItems:`center`,justifyContent:`center`,border:`none`,borderRadius:`50%`,background:`rgba(255, 255, 255, 0.9)`,color:`#2c020c`,cursor:`pointer`,boxShadow:`0 4px 12px rgba(0, 0, 0, 0.15)`,transition:`all 0.2s ease`,"&:hover":{transform:`scale(1.05)`}}),gm=W(`img`)({width:`100%`,maxHeight:`55dvh`,display:`block`,objectFit:`contain`,borderRadius:`16px`,marginBottom:`20px`}),_m=W(`h3`)({margin:`0 0 14px`,color:`#330611`,fontFamily:`'Alex Brush', cursive`,fontSize:`2.2rem`,fontWeight:400,lineHeight:1.1,"@media (max-width: 480px)":{fontSize:`1.6rem`}}),vm=W(`div`)({display:`flex`,flexDirection:`column`,gap:`2px`,"& p":{margin:0,color:`#4a2930`,fontFamily:`Georgia, serif`,fontSize:`1.4rem`,lineHeight:1.5}});function ym({open:e,onClose:t,title:n,names:r,image:i,alt:a=`Fotografía de los consejeros`}){return e?(0,B.jsx)(pm,{onClick:t,children:(0,B.jsxs)(mm,{onClick:e=>e.stopPropagation(),children:[(0,B.jsx)(hm,{type:`button`,onClick:t,"aria-label":`Cerrar`,children:(0,B.jsx)(Tr,{size:22})}),(0,B.jsx)(gm,{src:i,alt:a}),(0,B.jsx)(_m,{children:n}),(0,B.jsx)(lm,{}),(0,B.jsx)(vm,{children:r.map(e=>(0,B.jsx)(`p`,{children:e},e))})]})}):null}function bm({title:e,names:t,image:n,alt:r=`Fotografía de los consejeros`}){let[i,a]=(0,_.useState)(!1);return(0,B.jsxs)(B.Fragment,{children:[(0,B.jsxs)(fm,{onClick:()=>a(!0),children:[(0,B.jsx)(`div`,{className:`counselors-image`,role:`button`,tabIndex:0,onKeyDown:e=>{(e.key===`Enter`||e.key===` `)&&a(!0)},children:(0,B.jsx)(`img`,{src:n,alt:r,loading:`lazy`})}),(0,B.jsx)(`p`,{className:`counselors-title`,children:e}),(0,B.jsxs)(`div`,{className:`counselors-divider`,children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:16,fill:`currentColor`}),(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`div`,{className:`counselors-names`,children:t.map(e=>(0,B.jsx)(`p`,{children:e},e))})]}),(0,B.jsx)(ym,{open:i,onClose:()=>a(!1),title:e,names:t,image:n,alt:r})]})}var xm=La.article(({imagePosition:e})=>({display:`flex`,alignItems:`center`,gap:`24px`,width:`100%`,maxWidth:`500px`,margin:`0 auto 10px`,padding:`8px`,boxSizing:`border-box`,backgroundColor:`#fad4e8`,borderRadius:`18px`,border:`1px solid rgba(128, 0, 32, 0.08)`,boxShadow:`0 4px 14px rgba(61, 32, 37, 0.12)`,cursor:`pointer`,flexDirection:e===`right`?`row-reverse`:`row`,transition:`all 0.25s ease`,"&:hover":{transform:`translateY(-3px)`,boxShadow:`0 8px 20px rgba(61, 32, 37, 0.18)`},"&:focus-visible":{outline:`2px solid #800020`,outlineOffset:`4px`},"@media (max-width: 480px)":{gap:`16px`,padding:`12px`}})),Sm=La.div({width:`140px`,height:`170px`,flexShrink:0,overflow:`hidden`,borderRadius:`70px 70px 12px 12px`,border:`1px solid rgba(150, 110, 70, 0.35)`,"& img":{width:`100%`,height:`100%`,objectFit:`cover`,display:`block`},"@media (max-width: 480px)":{width:`115px`,height:`150px`}}),Cm=La.div({flex:1,minWidth:0}),wm=La.p({margin:`0 0 12px`,color:`#800020`,fontSize:`0.75rem`,letterSpacing:`0.15em`,textTransform:`uppercase`,fontWeight:600,"@media (max-width: 480px)":{fontSize:`0.65rem`}}),Tm=La.div({display:`flex`,flexDirection:`column`,gap:`4px`,"& p":{margin:0,color:`#3D2025`,fontFamily:`"Alex Brush", cursive`,fontSize:`1.8rem`,lineHeight:1.1},"@media (max-width: 480px)":{"& p":{fontSize:`1.45rem`}}}),Em=La.div({position:`relative`,display:`flex`,flexDirection:`column`,alignItems:`center`,padding:`35px 24px 28px`,textAlign:`center`}),Dm=La.img({width:`100%`,maxWidth:`380px`,height:`min(65vh, 480px)`,objectFit:`contain`,borderRadius:`10%`,display:`block`,marginBottom:`24px`,"@media (max-width: 600px)":{height:`min(60vh, 420px)`}}),Om=La.h2({margin:`0 0 14px`,color:`#800020`,fontFamily:`"Cormorant Garamond", serif`,fontSize:`1.5rem`,fontWeight:600,letterSpacing:`0.08em`,textTransform:`uppercase`}),km=La.div({display:`flex`,flexDirection:`column`,gap:`5px`,"& p":{margin:0,color:`#3D2025`,fontFamily:`"Alex Brush", cursive`,fontSize:`2.3rem`,lineHeight:1.1},"@media (max-width: 600px)":{"& p":{fontSize:`2rem`}}}),Am=({title:e,names:t,image:n,imagePosition:r=`left`})=>{let[i,a]=(0,_.useState)(!1);return(0,B.jsxs)(B.Fragment,{children:[(0,B.jsxs)(xm,{imagePosition:r,onClick:()=>a(!0),role:`button`,tabIndex:0,onKeyDown:e=>{(e.key===`Enter`||e.key===` `)&&(e.preventDefault(),a(!0))},children:[(0,B.jsx)(Sm,{children:n&&(0,B.jsx)(`img`,{src:n,alt:e})}),(0,B.jsxs)(Cm,{children:[(0,B.jsx)(wm,{children:e}),(0,B.jsx)(Tm,{children:t.map(e=>(0,B.jsx)(`p`,{children:e},e))})]})]}),(0,B.jsx)(Sp,{open:i,onClose:()=>a(!1),maxWidth:`sm`,fullWidth:!0,slotProps:{paper:{sx:{backgroundColor:`#fad4e8`,borderRadius:`22px`,overflow:`hidden`,margin:2}}},children:(0,B.jsxs)(Em,{children:[(0,B.jsx)(Zd,{onClick:()=>a(!1),"aria-label":`Cerrar`,sx:{position:`absolute`,top:12,right:12,zIndex:2,backgroundColor:`rgba(248, 226, 250, 0.9)`,color:`#3b0807`},children:(0,B.jsx)(Tr,{size:21})}),n&&(0,B.jsx)(Dm,{src:n,alt:e}),(0,B.jsx)(Om,{children:e}),(0,B.jsx)(lm,{width:`280px`,size:22}),(0,B.jsx)(km,{children:t.map(e=>(0,B.jsx)(`p`,{children:e},e))}),(0,B.jsx)(`div`,{className:`modal-heart`,children:`♥`})]})})]})},jm=Su((0,B.jsx)(`path`,{d:`M11.67 3.87 9.9 2.1 0 12l9.9 9.9 1.77-1.77L3.54 12z`}),`ArrowBackIos`),Mm=Su((0,B.jsx)(`path`,{d:`M6.23 20.23 8 22l10-10L8 2 6.23 3.77 14.46 12z`}),`ArrowForwardIos`),Nm=W(`div`)({display:`flex`,flexDirection:`column`,alignItems:`center`}),Pm=W(Zd,{shouldForwardProp:e=>e!==`left`})(({left:e})=>({position:`absolute`,top:`50%`,transform:`translateY(-50%)`,[e?`left`:`right`]:10,backgroundColor:`rgba(0,0,0,0.3)`,color:`#fff`,"&:hover":{backgroundColor:`rgba(0,0,0,0.5)`}})),Fm=W(`div`)({position:`absolute`,bottom:10,left:`50%`,transform:`translateX(-50%)`,display:`flex`,gap:8}),Im=W(`div`)(({active:e})=>({width:10,height:10,borderRadius:`50%`,backgroundColor:e?`#000`:`#bbb`,cursor:`pointer`})),Lm=W(`div`)({marginTop:`-35px`,marginLeft:`20px`}),Rm=W(hf)({width:120,height:120,cursor:`pointer`,objectFit:`cover`,border:`2px solid #fff`,boxShadow:`0 2px 4px rgba(0, 0, 0, 0.1)`,"@media (max-width: 600px)":{width:80,height:80},"@media (max-width: 960px)":{width:100,height:100}}),zm=W(`div`)(({theme:e})=>({position:`relative`,width:`100%`,maxWidth:`520px`,overflow:`hidden`,height:`clamp(420px, 125vw, 580px)`,borderRadius:`16px`,[e.breakpoints.up(`sm`)]:{height:`580px`},[e.breakpoints.up(`md`)]:{height:`620px`}})),Bm=W(`img`)({display:`block`,width:`100%`,height:`100%`,objectFit:`cover`,objectPosition:`center`}),Vm=({images:e=[],avatar:t,url:n})=>{let r=e.filter(e=>!!e.src),[i,a]=(0,_.useState)(0);(0,_.useEffect)(()=>{if(r.length<=1)return;let e=window.setInterval(()=>{a(e=>(e+1)%r.length)},3e3);return()=>window.clearInterval(e)},[r.length]);let o=()=>{a(e=>e===0?r.length-1:e-1)},s=()=>{a(e=>(e+1)%r.length)},c=e=>{a(e)};return r.length===0&&!t&&!n?null:(0,B.jsxs)(Nm,{children:[r.length>0&&(0,B.jsx)(Bf,{sx:{width:`100%`,maxWidth:`520px`,borderRadius:`16px`,boxShadow:`0 4px 18px rgba(0,0,0,0.12)`,overflow:`hidden`},children:(0,B.jsxs)(zm,{children:[(0,B.jsx)(Bm,{src:r[i].src,alt:r[i].alt||`Imagen ${i+1}`}),r.length>1&&(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(Pm,{left:!0,onClick:o,children:(0,B.jsx)(jm,{fontSize:`small`})}),(0,B.jsx)(Pm,{onClick:s,children:(0,B.jsx)(Mm,{fontSize:`small`})})]}),r.length>1&&(0,B.jsx)(Fm,{children:r.map((e,t)=>(0,B.jsx)(Im,{active:t===i,onClick:()=>c(t)},`${e.src}-${t}`))})]})}),t&&(0,B.jsx)(Lm,{children:n?(0,B.jsx)(`a`,{href:n,target:`_blank`,rel:`noreferrer`,children:(0,B.jsx)(Rm,{alt:`avatar`,src:t})}):(0,B.jsx)(Rm,{alt:`avatar`,src:t})})]})},Hm=W(`article`)(({theme:e})=>({width:`100%`,maxWidth:`360px`,boxSizing:`border-box`,padding:`32px 24px`,textAlign:`center`,display:`flex`,flexDirection:`column`,alignItems:`center`,backgroundColor:`#fae2f6`,border:`1px solid rgba(150, 110, 70, 0.3)`,borderRadius:`18px`,boxShadow:`0 5px 18px rgba(2, 2, 1, 0.06)`,transition:`transform 0.3s ease, box-shadow 0.3s ease`,"&:hover":{transform:`translateY(-4px)`,boxShadow:`0 9px 24px rgba(2, 2, 1, 0.10)`},[e.breakpoints.down(`sm`)]:{padding:`28px 20px`}}));W(`div`)({width:`54px`,height:`54px`,borderRadius:`50%`,display:`flex`,alignItems:`center`,justifyContent:`center`,backgroundColor:`#F0E4D0`,color:`#800020`,border:`1px solid rgba(128, 0, 32, 0.2)`,marginBottom:`20px`});var Um=W(`p`)({margin:`0 0 10px`,color:`#800020`,fontSize:`0.86rem`,fontWeight:600,letterSpacing:`0.2em`,textTransform:`uppercase`}),Wm=W(`h3`)({margin:`0 0 12px`,color:`#3D2025`,fontFamily:`"Cormorant Garamond", serif`,fontSize:`1.65rem`,fontWeight:600,lineHeight:1.2}),Gm=W(`p`)({margin:`0`,color:`#766A60`,fontSize:`0.9rem`,lineHeight:1.7}),Km=W(`div`)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,marginTop:`20px`,color:`#800020`,fontSize:`1.5rem`,fontWeight:600,"& svg":{flexShrink:0}}),qm=W(`a`)({display:`inline-flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,marginTop:`22px`,padding:`11px 22px`,color:`#FAF4E2`,backgroundColor:`#45041d`,borderRadius:`30px`,textDecoration:`none`,fontSize:`1.2rem`,fontWeight:500,transition:`all 0.25s ease`,"&:hover":{backgroundColor:`#72042e`,transform:`translateY(-2px)`}}),Jm=({kind:e,title:t,address:n,url:r,time:i})=>(0,B.jsxs)(Hm,{children:[(0,B.jsx)(Um,{children:e}),(0,B.jsx)(lm,{}),(0,B.jsx)(Wm,{children:t}),(0,B.jsx)(Gm,{children:n}),(0,B.jsxs)(Km,{children:[(0,B.jsx)(rr,{size:25}),(0,B.jsx)(`span`,{children:i})]}),(0,B.jsxs)(qm,{href:r,target:`_blank`,rel:`noopener noreferrer`,children:[(0,B.jsx)(hr,{size:15}),`Cómo llegar`]})]}),Ym=La.div`
+  `,textAlign:`center`,animation:`counselorsModalScaleIn 0.25s ease`,"@keyframes counselorsModalScaleIn":{from:{opacity:0,transform:`scale(0.94) translateY(10px)`},to:{opacity:1,transform:`scale(1) translateY(0)`}},"@media (max-width: 480px)":{padding:`16px`,borderRadius:`20px`,maxHeight:`88dvh`}}),Dm=W(`button`)({position:`absolute`,top:`12px`,right:`12px`,zIndex:2,width:`40px`,height:`40px`,display:`flex`,alignItems:`center`,justifyContent:`center`,border:`none`,borderRadius:`50%`,background:`rgba(255, 255, 255, 0.9)`,color:`#2c020c`,cursor:`pointer`,boxShadow:`0 4px 12px rgba(0, 0, 0, 0.15)`,transition:`all 0.2s ease`,"&:hover":{transform:`scale(1.05)`}}),Om=W(`img`)({width:`100%`,maxHeight:`55dvh`,display:`block`,objectFit:`contain`,borderRadius:`16px`,marginBottom:`20px`}),km=W(`h3`)({margin:`0 0 14px`,color:`#330611`,fontFamily:`'Alex Brush', cursive`,fontSize:`2.2rem`,fontWeight:400,lineHeight:1.1,"@media (max-width: 480px)":{fontSize:`1.6rem`}}),Am=W(`div`)({display:`flex`,flexDirection:`column`,gap:`2px`,"& p":{margin:0,color:`#4a2930`,fontFamily:`Georgia, serif`,fontSize:`1.4rem`,lineHeight:1.5}});function jm({open:e,onClose:t,title:n,names:r,image:i,alt:a=`Fotografía de los consejeros`}){return e?(0,B.jsx)(Tm,{onClick:t,children:(0,B.jsxs)(Em,{onClick:e=>e.stopPropagation(),children:[(0,B.jsx)(Dm,{type:`button`,onClick:t,"aria-label":`Cerrar`,children:(0,B.jsx)(Tr,{size:22})}),(0,B.jsx)(Om,{src:i,alt:a}),(0,B.jsx)(km,{children:n}),(0,B.jsx)(xm,{}),(0,B.jsx)(Am,{children:r.map(e=>(0,B.jsx)(`p`,{children:e},e))})]})}):null}function Mm({title:e,names:t,image:n,alt:r=`Fotografía de los consejeros`}){let[i,a]=(0,_.useState)(!1);return(0,B.jsxs)(B.Fragment,{children:[(0,B.jsxs)(wm,{onClick:()=>a(!0),children:[(0,B.jsx)(`div`,{className:`counselors-image`,role:`button`,tabIndex:0,onKeyDown:e=>{(e.key===`Enter`||e.key===` `)&&a(!0)},children:(0,B.jsx)(`img`,{src:n,alt:r,loading:`lazy`})}),(0,B.jsx)(`p`,{className:`counselors-title`,children:e}),(0,B.jsxs)(`div`,{className:`counselors-divider`,children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:16,fill:`currentColor`}),(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`div`,{className:`counselors-names`,children:t.map(e=>(0,B.jsx)(`p`,{children:e},e))})]}),(0,B.jsx)(jm,{open:i,onClose:()=>a(!1),title:e,names:t,image:n,alt:r})]})}var Nm=La.article(({imagePosition:e})=>({display:`flex`,alignItems:`center`,gap:`24px`,width:`100%`,maxWidth:`500px`,margin:`0 auto 10px`,padding:`8px`,boxSizing:`border-box`,backgroundColor:`#fad4e8`,borderRadius:`18px`,border:`1px solid rgba(128, 0, 32, 0.08)`,boxShadow:`0 4px 14px rgba(61, 32, 37, 0.12)`,cursor:`pointer`,flexDirection:e===`right`?`row-reverse`:`row`,transition:`all 0.25s ease`,"&:hover":{transform:`translateY(-3px)`,boxShadow:`0 8px 20px rgba(61, 32, 37, 0.18)`},"&:focus-visible":{outline:`2px solid #800020`,outlineOffset:`4px`},"@media (max-width: 480px)":{gap:`16px`,padding:`12px`}})),Pm=La.div({width:`140px`,height:`170px`,flexShrink:0,overflow:`hidden`,borderRadius:`70px 70px 12px 12px`,border:`1px solid rgba(150, 110, 70, 0.35)`,"& img":{width:`100%`,height:`100%`,objectFit:`cover`,display:`block`},"@media (max-width: 480px)":{width:`115px`,height:`150px`}}),Fm=La.div({flex:1,minWidth:0}),Im=La.p({margin:`0 0 12px`,color:`#800020`,fontSize:`0.75rem`,letterSpacing:`0.15em`,textTransform:`uppercase`,fontWeight:600,"@media (max-width: 480px)":{fontSize:`0.65rem`}}),Lm=La.div({display:`flex`,flexDirection:`column`,gap:`4px`,"& p":{margin:0,color:`#3D2025`,fontFamily:`"Alex Brush", cursive`,fontSize:`1.8rem`,lineHeight:1.1},"@media (max-width: 480px)":{"& p":{fontSize:`1.45rem`}}}),Rm=La.div({position:`relative`,display:`flex`,flexDirection:`column`,alignItems:`center`,padding:`35px 24px 28px`,textAlign:`center`}),zm=La.img({width:`100%`,maxWidth:`380px`,height:`min(65vh, 480px)`,objectFit:`contain`,borderRadius:`10%`,display:`block`,marginBottom:`24px`,"@media (max-width: 600px)":{height:`min(60vh, 420px)`}}),Bm=La.h2({margin:`0 0 14px`,color:`#800020`,fontFamily:`"Cormorant Garamond", serif`,fontSize:`1.5rem`,fontWeight:600,letterSpacing:`0.08em`,textTransform:`uppercase`}),Vm=La.div({display:`flex`,flexDirection:`column`,gap:`5px`,"& p":{margin:0,color:`#3D2025`,fontFamily:`"Alex Brush", cursive`,fontSize:`2.3rem`,lineHeight:1.1},"@media (max-width: 600px)":{"& p":{fontSize:`2rem`}}}),Hm=({title:e,names:t,image:n,imagePosition:r=`left`})=>{let[i,a]=(0,_.useState)(!1);return(0,B.jsxs)(B.Fragment,{children:[(0,B.jsxs)(Nm,{imagePosition:r,onClick:()=>a(!0),role:`button`,tabIndex:0,onKeyDown:e=>{(e.key===`Enter`||e.key===` `)&&(e.preventDefault(),a(!0))},children:[(0,B.jsx)(Pm,{children:n&&(0,B.jsx)(`img`,{src:n,alt:e})}),(0,B.jsxs)(Fm,{children:[(0,B.jsx)(Im,{children:e}),(0,B.jsx)(Lm,{children:t.map(e=>(0,B.jsx)(`p`,{children:e},e))})]})]}),(0,B.jsx)(Sp,{open:i,onClose:()=>a(!1),maxWidth:`sm`,fullWidth:!0,slotProps:{paper:{sx:{backgroundColor:`#fad4e8`,borderRadius:`22px`,overflow:`hidden`,margin:2}}},children:(0,B.jsxs)(Rm,{children:[(0,B.jsx)(Zd,{onClick:()=>a(!1),"aria-label":`Cerrar`,sx:{position:`absolute`,top:12,right:12,zIndex:2,backgroundColor:`rgba(248, 226, 250, 0.9)`,color:`#3b0807`},children:(0,B.jsx)(Tr,{size:21})}),n&&(0,B.jsx)(zm,{src:n,alt:e}),(0,B.jsx)(Bm,{children:e}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsx)(Vm,{children:t.map(e=>(0,B.jsx)(`p`,{children:e},e))}),(0,B.jsx)(`div`,{className:`modal-heart`,children:`♥`})]})})]})},Um=Su((0,B.jsx)(`path`,{d:`M11.67 3.87 9.9 2.1 0 12l9.9 9.9 1.77-1.77L3.54 12z`}),`ArrowBackIos`),Wm=Su((0,B.jsx)(`path`,{d:`M6.23 20.23 8 22l10-10L8 2 6.23 3.77 14.46 12z`}),`ArrowForwardIos`),Gm=W(`div`)({display:`flex`,flexDirection:`column`,alignItems:`center`}),Km=W(Zd,{shouldForwardProp:e=>e!==`left`})(({left:e})=>({position:`absolute`,top:`50%`,transform:`translateY(-50%)`,[e?`left`:`right`]:10,backgroundColor:`rgba(0,0,0,0.3)`,color:`#fff`,"&:hover":{backgroundColor:`rgba(0,0,0,0.5)`}})),qm=W(`div`)({position:`absolute`,bottom:10,left:`50%`,transform:`translateX(-50%)`,display:`flex`,gap:8}),Jm=W(`div`)(({active:e})=>({width:10,height:10,borderRadius:`50%`,backgroundColor:e?`#000`:`#bbb`,cursor:`pointer`})),Ym=W(`div`)({marginTop:`-35px`,marginLeft:`20px`}),Xm=W(hf)({width:120,height:120,cursor:`pointer`,objectFit:`cover`,border:`2px solid #fff`,boxShadow:`0 2px 4px rgba(0, 0, 0, 0.1)`,"@media (max-width: 600px)":{width:80,height:80},"@media (max-width: 960px)":{width:100,height:100}}),Zm=W(`div`)(({theme:e})=>({position:`relative`,width:`100%`,maxWidth:`520px`,overflow:`hidden`,height:`clamp(420px, 125vw, 580px)`,borderRadius:`16px`,[e.breakpoints.up(`sm`)]:{height:`580px`},[e.breakpoints.up(`md`)]:{height:`620px`}})),Qm=W(`img`)({display:`block`,width:`100%`,height:`100%`,objectFit:`cover`,objectPosition:`center`}),$m=({images:e=[],avatar:t,url:n})=>{let r=e.filter(e=>!!e.src),[i,a]=(0,_.useState)(0);(0,_.useEffect)(()=>{if(r.length<=1)return;let e=window.setInterval(()=>{a(e=>(e+1)%r.length)},3e3);return()=>window.clearInterval(e)},[r.length]);let o=()=>{a(e=>e===0?r.length-1:e-1)},s=()=>{a(e=>(e+1)%r.length)},c=e=>{a(e)};return r.length===0&&!t&&!n?null:(0,B.jsxs)(Gm,{children:[r.length>0&&(0,B.jsx)(Bf,{sx:{width:`100%`,maxWidth:`520px`,borderRadius:`16px`,boxShadow:`0 4px 18px rgba(0,0,0,0.12)`,overflow:`hidden`},children:(0,B.jsxs)(Zm,{children:[(0,B.jsx)(Qm,{src:r[i].src,alt:r[i].alt||`Imagen ${i+1}`}),r.length>1&&(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(Km,{left:!0,onClick:o,children:(0,B.jsx)(Um,{fontSize:`small`})}),(0,B.jsx)(Km,{onClick:s,children:(0,B.jsx)(Wm,{fontSize:`small`})})]}),r.length>1&&(0,B.jsx)(qm,{children:r.map((e,t)=>(0,B.jsx)(Jm,{active:t===i,onClick:()=>c(t)},`${e.src}-${t}`))})]})}),t&&(0,B.jsx)(Ym,{children:n?(0,B.jsx)(`a`,{href:n,target:`_blank`,rel:`noreferrer`,children:(0,B.jsx)(Xm,{alt:`avatar`,src:t})}):(0,B.jsx)(Xm,{alt:`avatar`,src:t})})]})},eh=W(`article`)(({theme:e})=>({width:`100%`,maxWidth:`360px`,boxSizing:`border-box`,padding:`32px 24px`,textAlign:`center`,display:`flex`,flexDirection:`column`,alignItems:`center`,backgroundColor:`#fae2f6`,border:`1px solid rgba(150, 110, 70, 0.3)`,borderRadius:`18px`,boxShadow:`0 5px 18px rgba(2, 2, 1, 0.06)`,transition:`transform 0.3s ease, box-shadow 0.3s ease`,"&:hover":{transform:`translateY(-4px)`,boxShadow:`0 9px 24px rgba(2, 2, 1, 0.10)`},[e.breakpoints.down(`sm`)]:{padding:`28px 20px`}}));W(`div`)({width:`54px`,height:`54px`,borderRadius:`50%`,display:`flex`,alignItems:`center`,justifyContent:`center`,backgroundColor:`#F0E4D0`,color:`#800020`,border:`1px solid rgba(128, 0, 32, 0.2)`,marginBottom:`20px`});var th=W(`p`)({margin:`0 0 10px`,color:`#800020`,fontSize:`0.86rem`,fontWeight:600,letterSpacing:`0.2em`,textTransform:`uppercase`}),nh=W(`h3`)({margin:`0 0 12px`,color:`#3D2025`,fontFamily:`"Cormorant Garamond", serif`,fontSize:`1.65rem`,fontWeight:600,lineHeight:1.2}),rh=W(`p`)({margin:`0`,color:`#766A60`,fontSize:`0.9rem`,lineHeight:1.7}),ih=W(`div`)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,marginTop:`20px`,color:`#800020`,fontSize:`1.5rem`,fontWeight:600,"& svg":{flexShrink:0}}),ah=W(`a`)({display:`inline-flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,marginTop:`22px`,padding:`11px 22px`,color:`#FAF4E2`,backgroundColor:`#45041d`,borderRadius:`30px`,textDecoration:`none`,fontSize:`1.2rem`,fontWeight:500,transition:`all 0.25s ease`,"&:hover":{backgroundColor:`#72042e`,transform:`translateY(-2px)`}}),oh=({kind:e,title:t,address:n,url:r,time:i})=>(0,B.jsxs)(eh,{children:[(0,B.jsx)(th,{children:e}),(0,B.jsx)(xm,{}),(0,B.jsx)(nh,{children:t}),(0,B.jsx)(rh,{children:n}),(0,B.jsxs)(ih,{children:[(0,B.jsx)(rr,{size:25}),(0,B.jsx)(`span`,{children:i})]}),(0,B.jsxs)(ah,{href:r,target:`_blank`,rel:`noopener noreferrer`,children:[(0,B.jsx)(hr,{size:15}),`Cómo llegar`]})]}),sh=La.div`
   width: 100%;
   max-width: 390px;
   margin: 10px auto 5px;
@@ -286,7 +286,141 @@ To suppress this warning, you need to explicitly provide the \`palette.${t}Chann
       height: 35px;
     }
   }
-`,Xm=[`LUN`,`MAR`,`MIÉ`,`JUE`,`VIE`,`SÁB`,`DOM`],Zm=[null,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31],Qm=()=>(0,B.jsxs)(Ym,{children:[(0,B.jsx)(`h3`,{className:`calendar-month`,children:`Diciembre`}),(0,B.jsx)(`p`,{className:`calendar-year`,children:`2026`}),(0,B.jsxs)(`div`,{className:`calendar-grid`,children:[Xm.map(e=>(0,B.jsx)(`div`,{className:`calendar-weekday`,children:e},e)),Zm.map((e,t)=>(0,B.jsx)(`div`,{className:`calendar-day ${e===19?`is-wedding-day`:``}`,children:e===19?(0,B.jsxs)(`span`,{className:`wedding-day-number`,children:[e,(0,B.jsx)(dr,{size:10,fill:`currentColor`})]}):e},e??`empty-${t}`))]}),(0,B.jsxs)(`div`,{className:`calendar-footer`,children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(`p`,{children:`SÁBADO 19 DE DICIEMBRE`}),(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`p`,{className:`calendar-message`,children:`¡El día que comienza nuestra historia juntos!`})]}),$m=`/assets/weddingpicture2-Cu4do3DQ.png`,eh=`/assets/conIglesia-D8ABrI7T.png`,th=`/assets/conCivil-BHty9mFC.png`,nh=`/assets/g6-404calrM.png`;function rh(){return(0,B.jsx)(Ea,{styles:Da`
+`,ch=[`LUN`,`MAR`,`MIÉ`,`JUE`,`VIE`,`SÁB`,`DOM`],lh=[null,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31],uh=()=>(0,B.jsxs)(sh,{children:[(0,B.jsx)(`h3`,{className:`calendar-month`,children:`Diciembre`}),(0,B.jsx)(`p`,{className:`calendar-year`,children:`2026`}),(0,B.jsxs)(`div`,{className:`calendar-grid`,children:[ch.map(e=>(0,B.jsx)(`div`,{className:`calendar-weekday`,children:e},e)),lh.map((e,t)=>(0,B.jsx)(`div`,{className:`calendar-day ${e===19?`is-wedding-day`:``}`,children:e===19?(0,B.jsxs)(`span`,{className:`wedding-day-number`,children:[e,(0,B.jsx)(dr,{size:10,fill:`currentColor`})]}):e},e??`empty-${t}`))]}),(0,B.jsxs)(`div`,{className:`calendar-footer`,children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(`p`,{children:`SÁBADO 19 DE DICIEMBRE`}),(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`p`,{className:`calendar-message`,children:`¡El día que comienza nueva historia juntos!`})]}),dh=W(wf)({width:`100%`,minHeight:`100dvh`,display:`flex`,justifyContent:`center`,alignItems:`center`,backgroundColor:`#e9ded4`,backgroundImage:`radial-gradient(circle, rgba(120,70,65,0.08) 1px, transparent 1px)`,backgroundSize:`18px 18px`}),fh=W(wf)({position:`relative`,width:`100%`,maxWidth:`430px`,height:`100dvh`,overflow:`hidden`,backgroundColor:`#1b1012`,"@media (min-width: 600px)":{height:`min(100dvh, 900px)`,borderRadius:`8px`,boxShadow:`0 10px 45px rgba(0,0,0,0.2)`}}),ph=W(`img`)({position:`absolute`,inset:0,width:`100%`,height:`100%`,objectFit:`cover`,objectPosition:`center`}),mh=W(wf)({position:`absolute`,inset:0,background:`linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.25) 45%, rgba(0,0,0,0.65))`}),hh=W(wf)({position:`absolute`,inset:0,zIndex:1,display:`flex`,flexDirection:`column`,alignItems:`center`,justifyContent:`flex-end`,padding:`15px`,textAlign:`center`,color:`#fff`,gap:`12px`}),gh=W(nf)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`12px`,fontFamily:`Georgia, serif`,fontSize:`1.5rem`,letterSpacing:`4px`,fontWeight:600,color:`#f2ce03`,span:{width:`28px`,height:`1px`,backgroundColor:`#e8c6b0`}});W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`2.6rem`,color:`#f5d9d0`,lineHeight:1.2});var _h=W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`3rem`,fontWeight:400,lineHeight:1.1,color:`#4A0718`,WebkitTextStroke:`0.8px #D4AF37`,textShadow:`
+    0 0 2px #FFF2B0,
+    0 0 5px rgba(212, 175, 55, 0.8),
+    1px 2px 4px rgba(0, 0, 0, 0.45)
+  `,"@media (max-width: 360px)":{fontSize:`3rem`}}),vh=W(wf)({display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`12px`,color:`#f0c9b6`,span:{width:`55px`,height:`1px`,backgroundColor:`#f0c9b6`}});W(nf)({fontFamily:`Georgia, serif`,fontSize:`1rem`,letterSpacing:`2px`,color:`#efc805`,marginBottom:`12px`}),W(nf)({fontFamily:`'Alex Brush', cursive`,fontSize:`1.7rem`,lineHeight:1.1,color:`#f5d9d0`});var yh=W(nf)({maxWidth:`330px`,fontFamily:`Georgia, serif`,fontSize:`1rem`,lineHeight:1.9,color:`#fff`,marginTop:`5px`});W(If)({marginTop:`18px`,padding:`12px 24px`,borderRadius:`30px`,border:`1px solid rgba(255,255,255,0.8)`,color:`#fff`,backgroundColor:`rgba(80, 10, 25, 0.55)`,fontFamily:`Georgia, serif`,fontSize:`0.8rem`,letterSpacing:`1px`,textTransform:`none`,display:`flex`,gap:`12px`,"&:hover":{backgroundColor:`#6b172d`},"&:disabled":{color:`#fff`,opacity:.7}});var bh=W(nf)({left:0,width:`100%`,zIndex:2,textAlign:`center`,fontFamily:`Georgia, serif`,fontSize:`1.5rem`,letterSpacing:`4px`,color:`#fff`}),xh=W(wf)({position:`absolute`,top:`72%`,left:`50%`,transform:`translateX(-50%)`,zIndex:3,display:`flex`,flexDirection:`column`,alignItems:`center`,justifyContent:`center`,gap:`8px`,width:`100%`,color:`#fff`,pointerEvents:`none`}),Sh=W(wf)({display:`flex`,alignItems:`center`,justifyContent:`center`,animation:`swipeAnimation 1.3s ease-in-out infinite`,svg:{fontSize:`55px`,filter:`drop-shadow(0 3px 8px rgba(0,0,0,0.7))`},"@keyframes swipeAnimation":{"0%, 100%":{transform:`translateY(-8px)`,opacity:.7},"50%":{transform:`translateY(12px)`,opacity:1}}}),Ch=W(nf)({fontFamily:`Georgia, serif`,fontSize:`0.95rem`,fontWeight:600,letterSpacing:`1px`,textAlign:`center`,color:`#fff`,textShadow:`0 2px 8px rgba(0,0,0,0.9)`,animation:`messageEntrance 0.8s ease-out both`,"@keyframes messageEntrance":{from:{opacity:0,transform:`translateY(-8px)`},to:{opacity:1,transform:`translateY(0)`}}});W(wf)({position:`relative`,width:`140px`,height:`85px`,marginBottom:`10px`,animation:`ringsEntrance 1.5s ease-out both`,".ring":{position:`absolute`,top:`5px`,width:`62px`,height:`62px`,borderRadius:`50%`,background:`transparent`,border:`none`,boxShadow:`
+    0 0 5px rgba(255, 230, 140, 0.9),
+    0 0 12px rgba(218, 165, 32, 0.75),
+    0 0 20px rgba(218, 165, 32, 0.4)
+  `,filter:`brightness(1.15) saturate(1.2)`,"&::before":{content:`""`,position:`absolute`,inset:0,borderRadius:`50%`,padding:`7px`,background:`linear-gradient(135deg, #fffbe0 0%, #f5d76e 15%, #d4a017 35%, #fff5c4 50%, #a66b08 70%, #ffe88a 85%, #fffbe0 100%)`,WebkitMask:`linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)`,WebkitMaskComposite:`xor`,maskComposite:`exclude`}},".ring-one":{left:`16px`,zIndex:2,animation:`ringOne 3s ease-in-out infinite`},".ring-two":{right:`16px`,zIndex:1,animation:`ringTwo 3s ease-in-out infinite`},"@keyframes ringsEntrance":{from:{opacity:0,transform:`scale(0.5)`},to:{opacity:1,transform:`scale(1)`}},"@keyframes ringOne":{"0%, 100%":{transform:`translateY(0) rotate(-15deg)`},"50%":{transform:`translateY(-4px) rotate(-10deg)`}},"@keyframes ringTwo":{"0%, 100%":{transform:`translateY(0) rotate(15deg)`},"50%":{transform:`translateY(4px) rotate(20deg)`}}});function wh({image:e=`/images/weddingpicture.png`}){let[t,n]=(0,_.useState)(!1);(0,_.useEffect)(()=>{let e=window.setTimeout(()=>{n(!0)},3e3);return()=>window.clearTimeout(e)},[]);let r=()=>{n(!1)};return(0,B.jsx)(dh,{children:(0,B.jsxs)(fh,{id:`inicio`,onTouchStart:r,onWheel:e=>{e.deltaY>0&&r()},children:[(0,B.jsx)(ph,{src:e,alt:`Decoración romántica de boda`}),(0,B.jsx)(mh,{}),(0,B.jsxs)(hh,{children:[(0,B.jsxs)(gh,{children:[(0,B.jsx)(`span`,{}),`Con mucho cariño para:`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(_h,{children:`Esther R. Correa`}),(0,B.jsxs)(vh,{children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:16}),(0,B.jsx)(`span`,{})]}),(0,B.jsx)(yh,{children:`Querida Esther, en este día tan especial quiero desearte un cumpleaños lleno de alegría, amor y momentos inolvidables. Que cada instante de este nuevo año de vida esté colmado de bendiciones y felicidad.`}),(0,B.jsx)(bh,{children:`¡Feliz cumpleaños!`})]}),t&&(0,B.jsxs)(xh,{children:[(0,B.jsx)(Sh,{children:(0,B.jsx)(Lp,{})}),(0,B.jsx)(Ch,{children:`Desliza hacia abajo`})]})]})})}La.div`
+  width: 100%;
+  max-width: 390px;
+  margin: 10px auto 5px;
+  padding: 30px 25px;
+  background: #fae2f6;
+  border: 1px solid #f5beeb;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(116, 57, 74, 0.09);
+  text-align: center;
+
+  .calendar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #74394a;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+  }
+
+  .calendar-month {
+    margin: 15px 0 0;
+    color: #74394a;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+    line-height: 1;
+  }
+
+  .calendar-year {
+    margin: 8px 0 25px;
+    color: #a8846a;
+    font-size: 1.2rem;
+    letter-spacing: 0.28em;
+  }
+
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 7px 3px;
+  }
+
+  .calendar-weekday {
+    padding-bottom: 12px;
+    color: #77786e;
+    font-size: 0.63rem;
+    font-weight: 700;
+  }
+
+  .calendar-day {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    aspect-ratio: 1;
+    color: #3f4038;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.5rem;
+
+    &.is-wedding-day {
+      color: white;
+    }
+  }
+
+  .wedding-day-number {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    border: 1px solid #c9a56a;
+    border-radius: 50%;
+    background: #74394a;
+    font-size: 1.9rem;
+    line-height: 1;
+
+    svg {
+      position: absolute;
+      bottom: -7px;
+      color: #c9a56a;
+    }
+  }
+
+  .calendar-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 28px;
+
+    span {
+      width: 25px;
+      height: 1px;
+      background: #a8846a;
+    }
+
+    p {
+      margin: 0;
+      color: #74394a;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
+  }
+
+  .calendar-message {
+    margin: 12px 0 0;
+    color: #77786e;
+    font-family: "Parisienne", cursive;
+    font-size: 1.35rem;
+  }
+
+  @media (max-width: 400px) {
+    padding: 20px 5px;
+
+    .calendar-grid {
+      gap: 5px 1px;
+    }
+
+    .wedding-day-number {
+      width: 35px;
+      height: 35px;
+    }
+  }
+`;var Th=`/assets/weddingpicture2-Cu4do3DQ.png`,Eh=`/assets/conIglesia-D8ABrI7T.png`,Dh=`/assets/conCivil-BHty9mFC.png`,Oh=`/assets/g6-404calrM.png`;function kh(){return(0,B.jsx)(Ea,{styles:Da`
         @import url("https://fonts.googleapis.com/css2?family=Parisienne&display=swap");
 
         .joselo-norma-page {
@@ -665,7 +799,7 @@ To suppress this warning, you need to explicitly provide the \`palette.${t}Chann
         }
 
         .joselo-norma-page .hero-image {
-          background-image: url(${nh});
+          background-image: url(${Oh});
           background-size: cover;
           background-position: center 45%;
         }
@@ -1266,4 +1400,624 @@ To suppress this warning, you need to explicitly provide the \`palette.${t}Chann
             transition-duration: 0.01ms !important;
           }
         }
-      `})}var ih=W(`div`)({width:`100%`,maxWidth:`420px`,margin:`10px auto`,padding:`10px`,textAlign:`center`}),ah=W(`div`)({display:`flex`,flexDirection:`column`,width:`100%`,maxWidth:`420px`,margin:`25px auto`,padding:`10px`,gap:`2rem`,textAlign:`center`}),oh=new Date(`2026-12-19T19:00:00-03:00`);function sh(){let e=Math.max(0,oh.getTime()-Date.now());return{days:Math.floor(e/864e5),hours:Math.floor(e/36e5%24),minutes:Math.floor(e/6e4%60),seconds:Math.floor(e/1e3%60)}}function ch(){let[e,t]=(0,_.useState)(sh);(0,_.useEffect)(()=>{let e=window.setInterval(()=>{t(sh())},1e3);return()=>window.clearInterval(e)},[]);let n=[[`Días`,e.days],[`Horas`,e.hours],[`Minutos`,e.minutes],[`Segundos`,e.seconds]];return(0,B.jsx)(`div`,{className:`countdown`,"aria-label":`Cuenta regresiva`,children:n.map(([e,t])=>(0,B.jsxs)(`div`,{className:`countdown-unit`,children:[(0,B.jsx)(`span`,{className:`countdown-number`,children:String(t).padStart(2,`0`)}),(0,B.jsx)(`span`,{className:`countdown-label`,children:e})]},e))})}var lh=()=>{let[e,t]=(0,_.useState)(!1),[n,r]=(0,_.useState)(``),[i,a]=(0,_.useState)(!1),o=(0,_.useRef)(null),s=new URLSearchParams(window.location.search).get(`invitado`)?.trim()||`Familia invitada`;async function c(){let e=o.current;if(e){if(e.paused)try{await e.play(),t(!0),r(``)}catch{t(!1),r(`No se pudo reproducir la canción. Comprueba el archivo de audio.`)}else e.pause(),t(!1)}}async function l(){a(!0);let e=o.current;if(e)try{e.currentTime===0&&(e.currentTime=13),await e.play(),t(!0),r(``)}catch{t(!1),r(`No se pudo reproducir la música. Puedes activarla desde el botón.`)}}return(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(rh,{}),(0,B.jsxs)(`main`,{className:`joselo-norma-page`,children:[(0,B.jsxs)(`div`,{className:`floating-hearts`,"aria-hidden":`true`,children:[(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`})]}),i?(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(em,{image:$m,nombreInvitado:s}),(0,B.jsx)(lm,{width:`280px`,size:22}),(0,B.jsx)(dm,{frase:`Hallé al que ama mi alma.`,cita:`Cantares 3:4`}),(0,B.jsx)(lm,{width:`280px`,size:22}),(0,B.jsxs)(`section`,{className:`hero`,id:`inicio`,children:[(0,B.jsx)(`div`,{className:`hero-image`,role:`img`,"aria-label":`Decoración romántica de boda`}),(0,B.jsx)(`div`,{className:`hero-overlay`}),(0,B.jsxs)(`div`,{className:`hero-content`,children:[(0,B.jsx)(`p`,{className:`script`,children:`Con la bendicion de Dios y el amor que nos une, hemos decidido caminar juntos para toda la vida!`}),(0,B.jsx)(`br`,{}),(0,B.jsx)(lm,{width:`280px`,size:22}),(0,B.jsx)(`br`,{}),(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`PADRES DEL NOVIO:`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`h2`,{children:`Corcino Villca (+)`}),(0,B.jsx)(`h2`,{children:` Romualda Moscoso (+)`}),(0,B.jsxs)(`div`,{className:`hero-divider`,children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:16}),(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`br`,{}),(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`PADRES DE LA NOVIA:`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`h2`,{children:`Agapo Otondo Colque (+)`}),(0,B.jsx)(`h2`,{children:`Julia Garcia Porco`}),(0,B.jsx)(lm,{width:`280px`,size:22})]}),(0,B.jsx)(`div`,{className:`hero-bottom`,children:`CON TODO NUESTRO AMOR`})]}),(0,B.jsxs)(ih,{children:[(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`NUESTOS CONSEJEROS:`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(bm,{title:`CONSEJEROS DE LA IGLESIA`,image:eh,names:[`Javier Villca Moscoso`,`Basilia Mamani Acuña`]}),(0,B.jsx)(lm,{width:`280px`,size:22}),(0,B.jsx)(bm,{title:`CONSEJEROS CIVILES`,image:th,names:[`Braulio Porco Estrada`,`Cirila Mamani Acuña`]}),(0,B.jsx)(lm,{width:`280px`,size:22})]}),(0,B.jsxs)(`section`,{className:`sponsors-section section`,children:[(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`NUESTROS PADRINOS`,(0,B.jsx)(`span`,{})]}),Rp.sponsors.map((e,t)=>(0,B.jsxs)(`div`,{children:[(0,B.jsx)(Am,{title:e.title,names:e.names,image:e.image,imagePosition:e.imagePosition||`left`}),t<Rp.sponsors.length-1&&(0,B.jsx)(lm,{width:`220px`,size:20})]},e.id))]}),(0,B.jsxs)(`section`,{className:`intro section`,id:`invitacion`,children:[(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`UN DÍA PARA RECORDAR`,(0,B.jsx)(`span`,{})]}),(0,B.jsxs)(`h2`,{children:[`¡Queremos`,(0,B.jsx)(`br`,{}),(0,B.jsx)(`em`,{children:`compartirlo contigo!`})]}),(0,B.jsx)(`p`,{className:`body-copy`,children:`Hay momentos que se vuelven inolvidables cuando los compartimos con las personas que queremos. Nos hace mucha ilusión invitarte a celebrar el comienzo de esta nueva etapa de nuestras vidas.`}),(0,B.jsx)(Qm,{})]}),(0,B.jsxs)(`section`,{className:`events section`,children:[(0,B.jsxs)(`p`,{className:`eyebrow`,children:[(0,B.jsx)(pr,{size:15}),`NOS ENCONTRAMOS EN:`]}),(0,B.jsxs)(ah,{children:[(0,B.jsx)(Jm,{kind:`CEREMONIA`,title:Rp.churchName,address:Rp.churchAddress,url:Rp.churchMapsUrl,time:`19:00 h`}),(0,B.jsx)(Jm,{kind:`CELEBRACIÓN`,title:Rp.venueName,address:Rp.venueAddress,url:Rp.venueMapsUrl,time:`21:00 h`})]})]}),(0,B.jsxs)(`section`,{className:`countdown-section section`,children:[(0,B.jsx)(`p`,{className:`eyebrow`,children:`LA CUENTA REGRESIVA COMIENZA`}),(0,B.jsx)(`h2`,{children:`Falta muy poco`}),(0,B.jsx)(ch,{}),(0,B.jsx)(`p`,{className:`small-note`,children:`Cada segundo nos acerca a un día muy especial.`})]}),(0,B.jsxs)(`section`,{className:`gallery-section section`,children:[(0,B.jsxs)(`div`,{className:`section-heading`,children:[(0,B.jsxs)(`p`,{className:`eyebrow`,children:[(0,B.jsx)($n,{size:15}),`NUESTROS MOMENTOS`]}),(0,B.jsxs)(`h2`,{children:[`Recuerdos que cuentan`,(0,B.jsx)(`br`,{}),(0,B.jsx)(`em`,{children:`nuestra historia`})]})]}),(0,B.jsx)(Vm,{images:Rp.gallery})]}),(0,B.jsxs)(`footer`,{className:`footer`,children:[(0,B.jsx)(dr,{size:20}),(0,B.jsx)(`p`,{className:`script`,children:`Con amor,`}),(0,B.jsx)(`h2`,{children:Rp.couple}),(0,B.jsx)(`p`,{children:Rp.dateLabel}),(0,B.jsx)(`span`,{className:`footer-line`}),(0,B.jsx)(`small`,{children:`HECHO CON AMOR · INVITACIÓN DIGITAL`})]})]}):(0,B.jsx)(Ip,{coupleName:Rp.couple,guestName:s,setOpenCard:l}),(0,B.jsx)(`audio`,{ref:o,id:`wedding-audio`,src:`/music/wedding-song.mp3`,loop:!0,preload:`none`,onEnded:()=>t(!1)}),i&&(0,B.jsxs)(`button`,{className:`music-button ${e?`is-playing`:``}`,onClick:c,"aria-label":e?`Pausar música`:`Reproducir música`,children:[e?(0,B.jsx)(_r,{size:17}):(0,B.jsx)(yr,{size:17}),(0,B.jsx)(sr,{size:17}),(0,B.jsx)(`span`,{children:e?`Música activada`:`Reproducir música`})]}),n&&(0,B.jsx)(`p`,{className:`music-error`,role:`alert`,children:n})]})]})},uh=W(`main`)({minHeight:`100dvh`,width:`100%`,boxSizing:`border-box`,display:`flex`,justifyContent:`center`,alignItems:`center`,padding:`24px`,background:`linear-gradient(135deg, #faf4e2 0%, #f5e8dc 100%)`}),dh=W(`section`)({width:`100%`,maxWidth:`520px`,boxSizing:`border-box`,padding:`36px`,background:`#f5d4d4`,border:`1.2px solid #cf919a`,borderRadius:`24px`,boxShadow:`0 15px 45px rgba(44, 2, 12, 0.15)`,"@media (max-width: 600px)":{padding:`26px 20px`,borderRadius:`20px`}}),fh=W(`h1`)({margin:`0 0 10px`,textAlign:`center`,color:`#3d0411`,fontFamily:`'Alex Brush', cursive`,fontSize:`3rem`,fontWeight:400,lineHeight:1.1,"@media (max-width: 600px)":{fontSize:`3rem`}}),ph=W(`p`)({margin:`0 auto 28px`,maxWidth:`420px`,textAlign:`center`,color:`#6b5b5f`,fontFamily:`Georgia, serif`,fontSize:`0.95rem`,lineHeight:1.6}),mh=W(`label`)({display:`block`,marginBottom:`8px`,color:`#2c020c`,fontFamily:`Georgia, serif`,fontSize:`0.9rem`,fontWeight:600}),hh=W(`input`)({width:`100%`,height:`50px`,boxSizing:`border-box`,padding:`0 15px`,border:`1px solid #d8c7c9`,borderRadius:`12px`,background:`#fff`,color:`#2c020c`,fontFamily:`Georgia, serif`,fontSize:`15px`,outline:`none`,transition:`all 0.2s ease`,"&::placeholder":{color:`#aaa`},"&:focus":{borderColor:`#8b1e3f`,boxShadow:`0 0 0 3px rgba(139, 30, 63, 0.10)`}}),gh=W(`button`)({width:`100%`,height:`52px`,marginTop:`16px`,border:`none`,borderRadius:`12px`,background:`#8b1e3f`,color:`#fff`,fontFamily:`Georgia, serif`,fontSize:`15px`,fontWeight:600,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover:not(:disabled)":{background:`#6f1732`,transform:`translateY(-1px)`},"&:disabled":{opacity:.45,cursor:`not-allowed`}}),_h=W(`div`)({marginTop:`30px`,paddingTop:`26px`,borderTop:`1px solid #eee0e2`}),vh=W(`div`)({display:`flex`,alignItems:`center`,gap:`8px`,"& input":{flex:1,minWidth:0,fontSize:`13px`}}),yh=W(`button`)({flexShrink:0,width:`50px`,height:`50px`,display:`flex`,alignItems:`center`,justifyContent:`center`,border:`none`,borderRadius:`12px`,background:`#2c020c`,color:`#fff`,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover":{background:`#4a0717`}}),bh=W(`div`)({display:`flex`,gap:`10px`,marginTop:`14px`,"@media (max-width: 480px)":{flexDirection:`column`}}),xh=W(`button`)({flex:1,minHeight:`48px`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,border:`none`,borderRadius:`12px`,background:`#8b1e3f`,color:`#fff`,fontFamily:`Georgia, serif`,fontSize:`14px`,fontWeight:600,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover":{background:`#6f1732`}}),Sh=W(`a`)({flex:1,minHeight:`48px`,boxSizing:`border-box`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,border:`1px solid #8b1e3f`,borderRadius:`12px`,background:`#fff`,color:`#8b1e3f`,textDecoration:`none`,fontFamily:`Georgia, serif`,fontSize:`14px`,fontWeight:600,transition:`all 0.2s ease`,"&:hover":{background:`#faf0f3`}}),Ch=W(`p`)({margin:`14px 0 0`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`6px`,color:`#397044`,fontFamily:`Georgia, serif`,fontSize:`13px`}),wh=W(`button`)({width:`100%`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`9px`,marginTop:`10px`,padding:`15px 18px`,border:`1px solid #74394a`,borderRadius:`12px`,color:`#74394a`,background:`#fff`,fontFamily:`inherit`,fontSize:`14px`,fontWeight:600,cursor:`pointer`,transition:`all 0.25s ease`,"&:hover":{background:`#74394a`,color:`#fffaf7`},"&:active":{transform:`scale(0.98)`}}),Th=`/assets/envelope-cf7P4fs9.png`,Eh=`https://xavieventos.vercel.app/joselo-&-norma/`,Dh=()=>{let[e,t]=(0,_.useState)(``),[n,r]=(0,_.useState)(``),[i,a]=(0,_.useState)(!1),o=()=>{let t=e.trim();if(!t)return;let n=`${Eh}?invitado=${encodeURIComponent(t)}`;r(n),a(!1)},s=async()=>{if(n)try{await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},2e3)}catch(e){console.error(`No se pudo copiar el enlace:`,e)}},c=e=>e.toLowerCase().replace(/\s+/g,` `).replace(/(^|\s)\S/g,e=>e.toUpperCase());return(0,B.jsx)(uh,{children:(0,B.jsxs)(dh,{children:[(0,B.jsx)(fh,{children:`Generar invitación`}),(0,B.jsx)(lm,{}),(0,B.jsx)(ph,{children:`Introduce el nombre de la persona o familia que recibirá la invitación.`}),(0,B.jsx)(mh,{htmlFor:`guestName`,children:`Nombre del invitado`}),(0,B.jsx)(hh,{id:`guestName`,type:`text`,value:e,onChange:e=>{t(c(e.target.value))},placeholder:`Ej. Heriberto Mamani y Familia`,onKeyDown:e=>{e.key===`Enter`&&o()}}),(0,B.jsx)(gh,{type:`button`,onClick:o,disabled:!e.trim(),children:`Generar invitación`}),n&&(0,B.jsxs)(_h,{children:[(0,B.jsx)(lm,{}),(0,B.jsx)(mh,{htmlFor:`generatedUrl`,children:`Enlace generado`}),(0,B.jsxs)(vh,{children:[(0,B.jsx)(hh,{id:`generatedUrl`,type:`text`,value:n,readOnly:!0}),(0,B.jsx)(yh,{type:`button`,onClick:s,title:`Copiar enlace`,children:i?(0,B.jsx)(tr,{size:20}):(0,B.jsx)(ar,{size:20})})]}),(0,B.jsxs)(bh,{children:[(0,B.jsxs)(xh,{type:`button`,onClick:async()=>{if(n)try{let t=await fetch(Th);if(!t.ok)throw Error(`No se pudo cargar la imagen`);let r=await t.blob(),i=new File([r],`invitacion-jose-luis-norma.webp`,{type:r.type||`image/webp`}),o={title:`Invitación de José Luis & Norma`,text:`${e}\n\n${n}`,url:n,files:[i]};if(navigator.share&&navigator.canShare&&navigator.canShare({files:[i]})){await navigator.share(o);return}await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},2e3)}catch(e){if(e.name===`AbortError`)return;console.error(`No se pudo compartir:`,e);try{await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},2e3)}catch(e){console.error(`No se pudo copiar el enlace:`,e)}}},children:[(0,B.jsx)(Cr,{size:18}),`Compartir invitación`]}),(0,B.jsxs)(Sh,{href:n,target:`_blank`,rel:`noopener noreferrer`,children:[(0,B.jsx)(lr,{size:18}),`Abrir invitación`]}),(0,B.jsxs)(wh,{onClick:()=>{t(``),r(``),a(!1)},children:[(0,B.jsx)(xr,{size:18}),`Generar nueva invitación`]})]}),i&&(0,B.jsxs)(Ch,{children:[(0,B.jsx)(tr,{size:16}),`Enlace copiado correctamente.`]})]})]})})};function Oh(){return(0,B.jsx)(En,{children:(0,B.jsxs)(Ht,{children:[(0,B.jsx)(Bt,{path:`/`,element:(0,B.jsx)(zt,{to:`/joselo-&-norma`,replace:!0})}),(0,B.jsx)(Bt,{path:`/joselo-&-norma`,element:(0,B.jsx)(lh,{})}),(0,B.jsx)(Bt,{path:`/invitation-generator-joselo-norma/admin`,element:(0,B.jsx)(Dh,{})}),(0,B.jsx)(Bt,{path:`*`,element:(0,B.jsx)(zt,{to:`/joselo-&-norma`,replace:!0})})]})})}function kh(){return(0,B.jsx)(Oh,{})}Ir.createRoot(document.getElementById(`root`)).render((0,B.jsx)(_.StrictMode,{children:(0,B.jsx)(kh,{})}));
+      `})}var Ah=W(`div`)({width:`100%`,maxWidth:`420px`,margin:`10px auto`,padding:`10px`,textAlign:`center`}),jh=W(`div`)({display:`flex`,flexDirection:`column`,width:`100%`,maxWidth:`420px`,margin:`25px auto`,padding:`10px`,gap:`2rem`,textAlign:`center`}),Mh=new Date(`2026-12-19T19:00:00-03:00`);function Nh(){let e=Math.max(0,Mh.getTime()-Date.now());return{days:Math.floor(e/864e5),hours:Math.floor(e/36e5%24),minutes:Math.floor(e/6e4%60),seconds:Math.floor(e/1e3%60)}}function Ph(){let[e,t]=(0,_.useState)(Nh);(0,_.useEffect)(()=>{let e=window.setInterval(()=>{t(Nh())},1e3);return()=>window.clearInterval(e)},[]);let n=[[`Días`,e.days],[`Horas`,e.hours],[`Minutos`,e.minutes],[`Segundos`,e.seconds]];return(0,B.jsx)(`div`,{className:`countdown`,"aria-label":`Cuenta regresiva`,children:n.map(([e,t])=>(0,B.jsxs)(`div`,{className:`countdown-unit`,children:[(0,B.jsx)(`span`,{className:`countdown-number`,children:String(t).padStart(2,`0`)}),(0,B.jsx)(`span`,{className:`countdown-label`,children:e})]},e))})}var Fh=()=>{let[e,t]=(0,_.useState)(!1),[n,r]=(0,_.useState)(``),[i,a]=(0,_.useState)(!1),o=(0,_.useRef)(null),s=new URLSearchParams(window.location.search).get(`invitado`)?.trim()||`Familia invitada`;async function c(){let e=o.current;if(e){if(e.paused)try{await e.play(),t(!0),r(``)}catch{t(!1),r(`No se pudo reproducir la canción. Comprueba el archivo de audio.`)}else e.pause(),t(!1)}}async function l(){a(!0);let e=o.current;if(e)try{e.currentTime===0&&(e.currentTime=2.8),await e.play(),t(!0),r(``)}catch{t(!1),r(`No se pudo reproducir la música. Puedes activarla desde el botón.`)}}return(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(kh,{}),(0,B.jsxs)(`main`,{className:`joselo-norma-page`,children:[(0,B.jsxs)(`div`,{className:`floating-hearts`,"aria-hidden":`true`,children:[(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`}),(0,B.jsx)(`span`,{children:`♥`})]}),i?(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(fm,{image:Th,nombreInvitado:s}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsx)(Cm,{frase:`Hallé al que ama mi alma.`,cita:`Cantares 3:4`}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsxs)(`section`,{className:`hero`,id:`inicio`,children:[(0,B.jsx)(`div`,{className:`hero-image`,role:`img`,"aria-label":`Decoración romántica de boda`}),(0,B.jsx)(`div`,{className:`hero-overlay`}),(0,B.jsxs)(`div`,{className:`hero-content`,children:[(0,B.jsx)(`p`,{className:`script`,children:`Con la bendicion de Dios y el amor que nos une, hemos decidido caminar juntos para toda la vida!`}),(0,B.jsx)(`br`,{}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsx)(`br`,{}),(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`PADRES DEL NOVIO:`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`h2`,{children:`Corcino Villca (+)`}),(0,B.jsx)(`h2`,{children:` Romualda Moscoso (+)`}),(0,B.jsxs)(`div`,{className:`hero-divider`,children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:16}),(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`br`,{}),(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`PADRES DE LA NOVIA:`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`h2`,{children:`Agapo Otondo Colque (+)`}),(0,B.jsx)(`h2`,{children:`Julia Garcia Porco`}),(0,B.jsx)(xm,{width:`280px`,size:22})]}),(0,B.jsx)(`div`,{className:`hero-bottom`,children:`CON TODO NUESTRO AMOR`})]}),(0,B.jsxs)(Ah,{children:[(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`NUESTROS CONSEJEROS:`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(Mm,{title:`CONSEJEROS DE LA IGLESIA`,image:Eh,names:[`Javier Villca Moscoso`,`Basilia Mamani Acuña`]}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsx)(Mm,{title:`CONSEJEROS CIVILES`,image:Dh,names:[`Braulio Porco Estrada`,`Cirila Mamani Acuña`]}),(0,B.jsx)(xm,{width:`280px`,size:22})]}),(0,B.jsxs)(`section`,{className:`sponsors-section section`,children:[(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`NUESTROS PADRINOS`,(0,B.jsx)(`span`,{})]}),Xp.sponsors.map((e,t)=>(0,B.jsxs)(`div`,{children:[(0,B.jsx)(Hm,{title:e.title,names:e.names,image:e.image,imagePosition:e.imagePosition||`left`}),t<Xp.sponsors.length-1&&(0,B.jsx)(xm,{width:`220px`,size:20})]},e.id))]}),(0,B.jsxs)(`section`,{className:`intro section`,id:`invitacion`,children:[(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`UN DÍA PARA RECORDAR`,(0,B.jsx)(`span`,{})]}),(0,B.jsxs)(`h2`,{children:[`¡Queremos`,(0,B.jsx)(`br`,{}),(0,B.jsx)(`em`,{children:`compartirlo contigo!`})]}),(0,B.jsx)(`p`,{className:`body-copy`,children:`Hay momentos que se vuelven inolvidables cuando los compartimos con las personas que queremos. Nos hace mucha ilusión invitarte a celebrar el comienzo de esta nueva etapa de nuestras vidas.`}),(0,B.jsx)(uh,{})]}),(0,B.jsxs)(`section`,{className:`events section`,children:[(0,B.jsxs)(`p`,{className:`eyebrow`,children:[(0,B.jsx)(pr,{size:15}),`NOS ENCONTRAMOS EN:`]}),(0,B.jsxs)(jh,{children:[(0,B.jsx)(oh,{kind:`CEREMONIA`,title:Xp.churchName,address:Xp.churchAddress,url:Xp.churchMapsUrl,time:`19:00 h`}),(0,B.jsx)(oh,{kind:`CELEBRACIÓN`,title:Xp.venueName,address:Xp.venueAddress,url:Xp.venueMapsUrl,time:`21:00 h`})]})]}),(0,B.jsxs)(`section`,{className:`countdown-section section`,children:[(0,B.jsx)(`p`,{className:`eyebrow`,children:`LA CUENTA REGRESIVA COMIENZA`}),(0,B.jsx)(`h2`,{children:`Falta muy poco`}),(0,B.jsx)(Ph,{}),(0,B.jsx)(`p`,{className:`small-note`,children:`Cada segundo nos acerca a un día muy especial.`})]}),(0,B.jsxs)(`section`,{className:`gallery-section section`,children:[(0,B.jsxs)(`div`,{className:`section-heading`,children:[(0,B.jsxs)(`p`,{className:`eyebrow`,children:[(0,B.jsx)($n,{size:15}),`NUESTROS MOMENTOS`]}),(0,B.jsxs)(`h2`,{children:[`Recuerdos que cuentan`,(0,B.jsx)(`br`,{}),(0,B.jsx)(`em`,{children:`nuestra historia`})]})]}),(0,B.jsx)($m,{images:Xp.gallery})]}),(0,B.jsxs)(`footer`,{className:`footer`,children:[(0,B.jsx)(dr,{size:20}),(0,B.jsx)(`p`,{className:`script`,children:`Con amor,`}),(0,B.jsx)(`h2`,{children:Xp.couple}),(0,B.jsx)(`p`,{children:Xp.dateLabel}),(0,B.jsx)(`span`,{className:`footer-line`}),(0,B.jsx)(`small`,{children:`HECHO CON AMOR · INVITACIÓN DIGITAL`})]})]}):(0,B.jsx)(Ip,{coupleName:Xp.couple,guestName:s,setOpenCard:l}),(0,B.jsx)(`audio`,{ref:o,id:`wedding-audio`,src:`/music/wedding-song.mp3`,loop:!0,preload:`none`,onEnded:()=>t(!1)}),i&&(0,B.jsxs)(`button`,{className:`music-button ${e?`is-playing`:``}`,onClick:c,"aria-label":e?`Pausar música`:`Reproducir música`,children:[e?(0,B.jsx)(_r,{size:17}):(0,B.jsx)(yr,{size:17}),(0,B.jsx)(sr,{size:17}),(0,B.jsx)(`span`,{children:e?`Música activada`:`Reproducir música`})]}),n&&(0,B.jsx)(`p`,{className:`music-error`,role:`alert`,children:n})]})]})},Ih=W(`main`)({minHeight:`100dvh`,width:`100%`,boxSizing:`border-box`,display:`flex`,justifyContent:`center`,alignItems:`center`,padding:`24px`,background:`linear-gradient(135deg, #faf4e2 0%, #f5e8dc 100%)`}),Lh=W(`section`)({width:`100%`,maxWidth:`520px`,boxSizing:`border-box`,padding:`36px`,background:`#f5d4d4`,border:`1.2px solid #cf919a`,borderRadius:`24px`,boxShadow:`0 15px 45px rgba(44, 2, 12, 0.15)`,"@media (max-width: 600px)":{padding:`26px 20px`,borderRadius:`20px`}}),Rh=W(`h1`)({margin:`0 0 10px`,textAlign:`center`,color:`#3d0411`,fontFamily:`'Alex Brush', cursive`,fontSize:`3rem`,fontWeight:400,lineHeight:1.1,"@media (max-width: 600px)":{fontSize:`2rem`}}),zh=W(`p`)({margin:`0 auto 10px`,maxWidth:`420px`,textAlign:`center`,color:`#6b5b5f`,fontFamily:`Georgia, serif`,fontSize:`0.95rem`,lineHeight:1.6}),Bh=W(`label`)({display:`block`,marginBottom:`8px`,color:`#2c020c`,fontFamily:`Georgia, serif`,fontSize:`0.9rem`,fontWeight:600}),Vh=W(`input`)({width:`100%`,height:`50px`,boxSizing:`border-box`,padding:`0 15px`,border:`1px solid #d8c7c9`,borderRadius:`12px`,background:`#fff`,color:`#2c020c`,fontFamily:`Georgia, serif`,fontSize:`15px`,outline:`none`,transition:`all 0.2s ease`,"&::placeholder":{color:`#aaa`},"&:focus":{borderColor:`#8b1e3f`,boxShadow:`0 0 0 3px rgba(139, 30, 63, 0.10)`}}),Hh=W(`button`)({width:`100%`,height:`52px`,marginTop:`16px`,border:`none`,borderRadius:`12px`,background:`#8b1e3f`,color:`#fff`,fontFamily:`Georgia, serif`,fontSize:`15px`,fontWeight:600,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover:not(:disabled)":{background:`#6f1732`,transform:`translateY(-1px)`},"&:disabled":{opacity:.45,cursor:`not-allowed`}}),Uh=W(`div`)({marginTop:`5px`,paddingTop:`5px`,borderTop:`1px solid #eee0e2`}),Wh=W(`div`)({display:`flex`,alignItems:`center`,gap:`8px`,"& input":{flex:1,minWidth:0,fontSize:`13px`}}),Gh=W(`button`)({flexShrink:0,width:`50px`,height:`50px`,display:`flex`,alignItems:`center`,justifyContent:`center`,border:`none`,borderRadius:`12px`,background:`#2c020c`,color:`#fff`,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover":{background:`#4a0717`}}),Kh=W(`div`)({display:`flex`,gap:`10px`,marginTop:`14px`,"@media (max-width: 480px)":{flexDirection:`column`}}),qh=W(`button`)({flex:1,minHeight:`48px`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,border:`none`,borderRadius:`12px`,background:`#8b1e3f`,color:`#fff`,fontFamily:`Georgia, serif`,fontSize:`14px`,fontWeight:600,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover":{background:`#6f1732`}}),Jh=W(`a`)({flex:1,minHeight:`48px`,boxSizing:`border-box`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,border:`1px solid #8b1e3f`,borderRadius:`12px`,background:`#fff`,color:`#8b1e3f`,textDecoration:`none`,fontFamily:`Georgia, serif`,fontSize:`14px`,fontWeight:600,transition:`all 0.2s ease`,"&:hover":{background:`#faf0f3`}}),Yh=W(`p`)({margin:`14px 0 0`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`6px`,color:`#397044`,fontFamily:`Georgia, serif`,fontSize:`13px`}),Xh=W(`button`)({width:`100%`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`9px`,marginTop:`10px`,padding:`15px 18px`,border:`1px solid #74394a`,borderRadius:`12px`,color:`#74394a`,background:`#fff`,fontFamily:`inherit`,fontSize:`14px`,fontWeight:600,cursor:`pointer`,transition:`all 0.25s ease`,"&:hover":{background:`#74394a`,color:`#fffaf7`},"&:active":{transform:`scale(0.98)`}}),Zh=`/assets/envelope-BLl8shGS.png`,Qh=`https://xavieventos.vercel.app/joselo-&-norma/`,$h=()=>{let[e,t]=(0,_.useState)(``),[n,r]=(0,_.useState)(``),[i,a]=(0,_.useState)(!1);(0,_.useEffect)(()=>{e.trim()||(r(``),a(!1))},[e]);let o=async()=>{if(n)try{await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},2e3)}catch(e){console.error(`No se pudo copiar el enlace:`,e)}},s=e=>e.toLowerCase().replace(/\s+/g,` `).replace(/(^|\s)\S/g,e=>e.toUpperCase()),c=async()=>{if(n)try{let t=await fetch(Zh);if(!t.ok)throw Error(`No se pudo cargar la imagen`);let r=await t.blob(),i=new File([r],`invitacion-jose-luis-norma.webp`,{type:r.type||`image/webp`}),o={title:`Invitación de José Luis & Norma`,text:`${e}\n`,url:n,files:[i]};if(navigator.share&&navigator.canShare&&navigator.canShare({files:[i]})){await navigator.share(o);return}await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},2e3)}catch(e){if(e.name===`AbortError`)return;console.error(`No se pudo compartir:`,e);try{await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},1500)}catch(e){console.error(`No se pudo copiar el enlace:`,e)}}},l=()=>{let t=e.trim();if(!t){r(``);return}let n=`${Qh}?invitado=${encodeURIComponent(t)}`;r(n),a(!1)};return(0,B.jsx)(Ih,{children:(0,B.jsxs)(Lh,{children:[(0,B.jsx)(Rh,{children:`Generar invitación`}),(0,B.jsx)(xm,{}),(0,B.jsx)(zh,{children:`Introduce el nombre de la persona o familia que recibirá la invitación.`}),(0,B.jsx)(Bh,{htmlFor:`guestName`,children:`Nombre del invitado`}),(0,B.jsx)(Vh,{id:`guestName`,type:`text`,value:e,onChange:e=>{t(s(e.target.value))},placeholder:`Ej. Heriberto Mamani y Familia`,onKeyDown:e=>{e.key===`Enter`&&l()}}),(0,B.jsx)(Hh,{type:`button`,onClick:l,disabled:!e.trim(),children:`Generar invitación`}),n&&(0,B.jsxs)(Uh,{children:[(0,B.jsx)(xm,{}),(0,B.jsx)(Bh,{htmlFor:`generatedUrl`,children:`Enlace generado`}),(0,B.jsxs)(Wh,{children:[(0,B.jsx)(Vh,{id:`generatedUrl`,type:`text`,value:n,readOnly:!0}),(0,B.jsx)(Gh,{type:`button`,onClick:o,title:`Copiar enlace`,children:i?(0,B.jsx)(tr,{size:20}):(0,B.jsx)(ar,{size:20})})]}),(0,B.jsxs)(Kh,{children:[(0,B.jsxs)(qh,{type:`button`,onClick:c,children:[(0,B.jsx)(Cr,{size:18}),`Compartir invitación`]}),(0,B.jsxs)(Jh,{href:n,target:`_blank`,rel:`noopener noreferrer`,children:[(0,B.jsx)(lr,{size:18}),`Abrir invitación`]}),(0,B.jsxs)(Xh,{onClick:()=>{t(``),r(``),a(!1)},children:[(0,B.jsx)(xr,{size:18}),`Generar nueva invitación`]})]}),i&&(0,B.jsxs)(Yh,{children:[(0,B.jsx)(tr,{size:16}),`Enlace copiado correctamente.`]})]})]})})},eg=`/assets/3-CJyOKTXC.png`,tg=`/assets/1-C25ZUgTp.png`,ng=`/assets/2-DLVSBf6A.png`,rg=`/assets/4-Dq-9apIj.png`,ig=`/assets/5-CaEOcRw9.png`,ag=`/assets/6-CZMdPolj.png`,og=`/assets/7-BHzxD6iH.png`,sg=`/assets/8-C7v26QEo.png`,cg=`/assets/9-dzhLOW4I.png`,lg=`/assets/10-Bf9nR7dJ.png`,ug=`/assets/11-khQDnxzU.png`,dg={couple:`José Luis y Norma`,dateLabel:`Sábado 19 de diciembre de 2026`,timeLabel:`17:00 h`,churchName:`Iglesia Asamblea de Dios Rayo de Sol`,churchAddress:`Calle Ceibo 1506, Glew, Buenos Aires, Argentina (CP 1856)`,churchMapsUrl:`https://www.google.com/maps/search/?api=1&query=Calle+Ceibo+1506%2C+Glew%2C+Buenos+Aires%2C+Argentina+1856`,venueName:`Local Nor Cinti`,venueAddress:`Calle Manuel Gálvez 4050, Glew, Buenos Aires, Argentina (CP 1856)`,venueMapsUrl:`https://www.google.com/maps/search/?api=1&query=Local+Nor+Cinti%2C+Calle+Manuel+Galvez+4050%2C+Glew%2C+Buenos+Aires%2C+Argentina+1856`,songTitle:`Nuestra canción`,sponsors:[{id:1,title:`Padrinos de alianza`,names:[`Medrin Villca`,`Elsa Alvarado`],image:Rp,imagePosition:`right`},{id:2,title:`Padrinos de local`,names:[`Delfin Quispe`,`Isilda Otondo`],image:zp,imagePosition:`left`},{id:3,title:`Padrinos de torta`,names:[`Nicolás Mancilla`,`Lourdes Villca`],image:Bp,imagePosition:`right`},{id:4,title:`Padrinos de decoracion`,names:[`Walter Moscoso`,`Rosalia Mollo`],image:Vp,imagePosition:`left`},{id:5,title:`Padrinos de decoracion`,names:[`Moises Moscoso`,`Delia Villca`],image:Hp,imagePosition:`right`},{id:6,title:`Padrinos de foto y video`,names:[`Gabriel Marcelo Villca Cruz`],image:Up,imagePosition:`left`},{id:7,title:`Padrinos de sonido`,names:[`Reynaldo Villca`,`Nancy Pascuale`],image:Wp,imagePosition:`right`},{id:8,title:`Padrinos de ministerio de alabanza`,names:[`Braulio Porco Estrada`,`Cirila Mamamni Acuña`],image:Gp,imagePosition:`left`},{id:9,title:`Padrinos de invitacion`,names:[`Heriberto Mamani Acuña`,`Delfina Villca Moscoso`],image:Kp,imagePosition:`right`},{id:10,title:`Padrinos de centro de mesa`,names:[`Tito Vera`,`Rosenda Otondo`],image:qp,imagePosition:`left`},{id:11,title:`Padrinos de suvenirs`,names:[`Cristian Villca Cruz`,`Ana Maria Acarapi`],image:Jp,imagePosition:`right`},{id:12,title:`Madrina de belleza`,names:[`Yanet Otondo`],image:Yp,imagePosition:`left`}],gallery:[{src:tg,alt:`Imagen 1`},{src:ng,alt:`Imagen 2`},{src:eg,alt:`Imagen 3`},{src:rg,alt:`Imagen 4`},{src:ig,alt:`Imagen 5`},{src:ag,alt:`Imagen 6`},{src:og,alt:`Imagen 7`},{src:sg,alt:`Imagen 8`},{src:cg,alt:`Imagen 9`},{src:lg,alt:`Imagen 10`},{src:ug,alt:`Imagen 11`},{src:`/assets/12-CsIYnzIt.png`,alt:`Imagen 12`},{src:`/assets/13-g6FYnHN2.jpeg`,alt:`Imagen 13`},{src:`/assets/14-BtDQha1q.png`,alt:`Imagen 14`}]};function fg(){return(0,B.jsx)(Ea,{styles:Da`
+        @import url("https://fonts.googleapis.com/css2?family=Parisienne&display=swap");
+
+        .esther-rosio-page {
+          --cream: #fff8e9;
+          --paper: #f5ebd5;
+          --ink: #3f4038;
+          --muted: #77786e;
+          --burgundy: #63764b;
+          --gold: #c7a45a;
+          --line: #e5d8b9;
+
+          width: 100%;
+          min-height: 100vh;
+          overflow-x: clip;
+          overflow-y: visible;
+          position: relative;
+          box-sizing: border-box;
+          font-family: "DM Sans", sans-serif;
+          color: var(--ink);
+          background: var(--cream);
+          font-synthesis: none;
+          text-rendering: optimizeLegibility;
+          -webkit-font-smoothing: antialiased;
+        }
+
+        .esther-rosio-page section {
+          padding: 100px 24px;
+          text-align: center;
+        }
+
+        .esther-rosio-page h1,
+        .esther-rosio-page h2,
+        .esther-rosio-page h3 {
+          font-family: "Cormorant Garamond", serif;
+          font-weight: 500;
+          margin-top: 0;
+        }
+
+        .esther-rosio-page p {
+          margin-top: 0;
+        }
+
+        .esther-rosio-page h2 {
+          font-size: clamp(2.5rem, 5vw, 4.1rem);
+          line-height: 1.02;
+          margin-bottom: 24px;
+        }
+
+        .esther-rosio-page h2 em {
+          color: var(--burgundy);
+          font-weight: 400;
+        }
+
+        .esther-rosio-page .eyebrow {
+          color: var(--burgundy);
+          font-size: 0.69rem;
+          font-weight: 700;
+          letter-spacing: 0.2em;
+          margin: 0 0 18px;
+        }
+
+        .esther-rosio-page .script {
+          font-family: "Parisienne", cursive;
+          font-size: clamp(1.8rem, 4vw, 2.7rem);
+          margin: 0 0 8px;
+        }
+
+        .esther-rosio-page .body-copy {
+          color: var(--muted);
+          line-height: 1.9;
+          max-width: 590px;
+          margin: 0 auto 28px;
+          font-size: 0.96rem;
+        }
+
+        .esther-rosio-page .small-note {
+          color: #929187;
+          font-size: 0.77rem;
+          margin: 25px auto 0;
+          max-width: 520px;
+          line-height: 1.7;
+        }
+
+        .esther-rosio-page .muted {
+          color: var(--muted);
+        }
+        /* =========================================
+           GIRASOLES INTERACTIVOS - TODA LA PÁGINA
+        ========================================= */
+
+        .floating-sunflowers {
+          position: fixed;
+          inset: 0;
+          width: 100%;
+          height: 100vh;
+          overflow: hidden;
+          pointer-events: none;
+          z-index: 20;
+        }
+
+        .floating-sunflowers .sunflower-button {
+          position: absolute;
+          left: var(--left);
+          bottom: -55px;
+          display: block;
+          padding: 0;
+          border: 0;
+          background: transparent;
+          color: inherit;
+          font-size: var(--size);
+          line-height: 1;
+          opacity: 0;
+          cursor: pointer;
+          pointer-events: auto;
+          touch-action: manipulation;
+          filter: drop-shadow(0 2px 5px #00000035);
+          animation: sunflower-rise var(--duration) linear infinite;
+          animation-delay: var(--delay);
+          will-change: transform, opacity;
+        }
+
+        .floating-sunflowers .sunflower-button:hover {
+          filter: drop-shadow(0 0 12px #e9bb39);
+        }
+
+        .floating-sunflowers .sunflower-button:focus-visible {
+          outline: 2px solid #c7a45a;
+          outline-offset: 5px;
+          border-radius: 50%;
+        }
+
+        .sunflower-message {
+          position: fixed;
+          z-index: 40;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          width: min(340px, calc(100vw - 40px));
+          padding: 28px 24px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 12px;
+          text-align: center;
+          background: #fffdf4;
+          border: 1px solid #e4d3a9;
+          border-radius: 22px;
+          box-shadow: 0 15px 50px #00000025, 0 0 30px #e9d8a866;
+          pointer-events: none;
+          animation: message-appear 0.5s ease both;
+        }
+
+        .sunflower-message p {
+          margin: 0;
+          color: #63764b;
+          font-family: "Parisienne", cursive;
+          font-size: clamp(1.7rem, 6vw, 2.2rem);
+          line-height: 1.3;
+        }
+
+        .sunflower-message .message-heart {
+          color: #d88a91;
+          font-size: 25px;
+          animation: heart-beat 1s ease-in-out infinite;
+        }
+
+        .sunflower-message .message-flower {
+          font-size: 30px;
+          animation: flower-bounce 1.5s ease-in-out infinite;
+        }
+
+        @keyframes sunflower-rise {
+          0% {
+            transform: translate3d(0, 0, 0) rotate(0deg) scale(0.75);
+            opacity: 0;
+          }
+          8% { opacity: 0.95; }
+          25% {
+            transform: translate3d(calc(35px * var(--drift)), -25vh, 0)
+              rotate(calc(var(--rotation) * 0.5)) scale(0.95);
+            opacity: 0.9;
+          }
+          50% {
+            transform: translate3d(calc(-25px * var(--drift)), -55vh, 0)
+              rotate(var(--rotation)) scale(1);
+            opacity: 0.85;
+          }
+          75% {
+            transform: translate3d(calc(30px * var(--drift)), -85vh, 0)
+              rotate(calc(var(--rotation) * -0.5)) scale(0.9);
+            opacity: 0.75;
+          }
+          100% {
+            transform: translate3d(calc(-15px * var(--drift)), -115vh, 0)
+              rotate(0deg) scale(0.8);
+            opacity: 0;
+          }
+        }
+
+        @keyframes message-appear {
+          from {
+            opacity: 0;
+            transform: translate(-50%, -40%) scale(0.8);
+          }
+          to {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+          }
+        }
+
+        @keyframes heart-beat {
+          0%, 100% { transform: scale(1); }
+          50% { transform: scale(1.25); }
+        }
+
+        @keyframes flower-bounce {
+          0%, 100% { transform: translateY(0) rotate(-5deg); }
+          50% { transform: translateY(-7px) rotate(5deg); }
+        }
+
+        /* =========================================
+           MÚSICA
+        ========================================= */
+
+        .esther-rosio-page .music-button {
+          position: fixed;
+          z-index: 50;
+          top: 18px;
+          right: 18px;
+          display: flex;
+          align-items: center;
+          gap: 9px;
+          border: 1px solid #ffffff85;
+          background: #fffdf0e8;
+          color: var(--ink);
+          border-radius: 999px;
+          padding: 11px 15px;
+          box-shadow: 0 4px 20px #00000012;
+          cursor: pointer;
+          font-size: 0.75rem;
+        }
+
+        .esther-rosio-page .music-button.is-playing {
+          background: var(--burgundy);
+          color: white;
+        }
+
+        .esther-rosio-page .music-error {
+          position: fixed;
+          z-index: 50;
+          top: 62px;
+          right: 18px;
+          max-width: min(320px, calc(100vw - 36px));
+          margin: 0;
+          padding: 9px 12px;
+          border-radius: 8px;
+          background: #fffdf0;
+          color: #9b2c2c;
+          font-size: 0.75rem;
+          box-shadow: 0 4px 20px #00000012;
+        }
+
+        /* =========================================
+           PORTADA
+        ========================================= */
+
+        .esther-rosio-page .hero-image,
+        .esther-rosio-page .hero-overlay {
+          position: absolute;
+          inset: 0;
+          z-index: -2;
+        }
+
+        .esther-rosio-page .hero-image {
+          background-image: url(${ug});
+          background-size: cover;
+          background-position: center 45%;
+        }
+
+        .esther-rosio-page .hero-overlay {
+          z-index: -1;
+          background: linear-gradient(
+            180deg,
+            #20251f5c,
+            #24291f70 48%,
+            #1f241f9c
+          );
+        }
+
+        .esther-rosio-page .hero-content {
+          position: relative;
+          z-index: 2;
+          max-width: 900px;
+          width: 100%;
+          animation: jn-appear 0.9s ease-out both;
+        }
+
+        .esther-rosio-page .hero-kicker {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 13px;
+          letter-spacing: 0.28em;
+          font-size: 0.95rem;
+        }
+
+        .esther-rosio-page .hero-kicker span {
+          width: 30px;
+          height: 1px;
+          background: #e2d1ae;
+        }
+
+        .esther-rosio-page .hero .script {
+          margin-top: 50px;
+          color: #f3e4c7;
+        }
+
+        .esther-rosio-page .hero h1 {
+          font-size: clamp(3.3rem, 10vw, 7.5rem);
+          line-height: 0.96;
+          margin: 12px 0 26px;
+          text-wrap: balance;
+        }
+
+        .esther-rosio-page .hero-divider {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 14px;
+          color: #e2c99b;
+          margin-bottom: 24px;
+        }
+
+        .esther-rosio-page .hero-divider span {
+          height: 1px;
+          width: 50px;
+          background: #e2c99b;
+        }
+
+        .esther-rosio-page .hero-date {
+          letter-spacing: 0.12em;
+          font-size: 0.85rem;
+          margin-bottom: 34px;
+        }
+
+        .esther-rosio-page .hero-bottom {
+          position: absolute;
+          z-index: 2;
+          bottom: 25px;
+          font-size: 0.58rem;
+          letter-spacing: 0.25em;
+          color: #ffffffc9;
+        }
+
+        /* =========================================
+           BOTONES
+        ========================================= */
+
+        .esther-rosio-page .button {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+          border: 0;
+          border-radius: 2px;
+          padding: 14px 23px;
+          font-size: 0.78rem;
+          letter-spacing: 0.02em;
+          text-decoration: none;
+          cursor: pointer;
+          transition: transform 0.2s, background 0.2s;
+        }
+
+        .esther-rosio-page .button:hover {
+          transform: translateY(-2px);
+        }
+
+        .esther-rosio-page .button-light {
+          color: white;
+          border: 1px solid #ffffffa6;
+          background: #ffffff13;
+        }
+
+        .esther-rosio-page .button-light:hover {
+          background: #ffffff28;
+        }
+
+        .esther-rosio-page .button-dark {
+          background: var(--burgundy);
+          color: white;
+        }
+
+        .esther-rosio-page .button-dark:hover {
+          background: #4c2633;
+        }
+
+        /* =========================================
+           INTRODUCCIÓN
+        ========================================= */
+
+        .esther-rosio-page .intro {
+          background: var(--paper);
+        }
+
+        .esther-rosio-page .intro .body-copy {
+          margin-top: 28px;
+        }
+
+        /* =========================================
+           CARTA
+        ========================================= */
+
+        .esther-rosio-page .letter-section {
+          background: var(--cream);
+        }
+
+        .esther-rosio-page .letter-card {
+          position: relative;
+          max-width: 700px;
+          margin: 0 auto;
+          padding: clamp(30px, 6vw, 65px);
+          background: #fffdf6;
+          border: 1px solid var(--line);
+          box-shadow: 0 12px 35px #5d4b2510;
+          text-align: left;
+          line-height: 1.9;
+        }
+
+        .esther-rosio-page .letter-card p {
+          color: var(--muted);
+          margin-bottom: 18px;
+        }
+
+        .esther-rosio-page .letter-card .script {
+          color: var(--burgundy);
+          text-align: center;
+          margin-bottom: 25px;
+        }
+
+        /* =========================================
+           GALERÍA
+        ========================================= */
+
+        .esther-rosio-page .gallery-section {
+          background: var(--paper);
+        }
+
+        .esther-rosio-page .section-heading {
+          margin-bottom: 40px;
+        }
+
+        .esther-rosio-page .section-heading .eyebrow {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 8px;
+        }
+
+        .esther-rosio-page .gallery {
+          display: grid;
+          grid-template-columns: 1fr 1.1fr 1fr;
+          gap: 18px;
+          max-width: 1050px;
+          margin: auto;
+          align-items: center;
+        }
+
+        .esther-rosio-page .gallery-photo {
+          overflow: hidden;
+          margin: 0;
+          background: #e6dfd2;
+        }
+
+        .esther-rosio-page .gallery-photo img {
+          display: block;
+          width: 100%;
+          height: 360px;
+          object-fit: cover;
+          transition: transform 0.6s;
+        }
+
+        .esther-rosio-page .gallery-photo:hover img {
+          transform: scale(1.04);
+        }
+
+        .esther-rosio-page .photo-2 img {
+          height: 430px;
+        }
+
+        /* =========================================
+           FINAL Y PIE DE PÁGINA
+        ========================================= */
+
+        .esther-rosio-page .final-section {
+          background: var(--cream);
+        }
+
+        .esther-rosio-page .footer {
+          text-align: center;
+          padding: 65px 24px 35px;
+          background: #63764b;
+          color: #fffaf1;
+        }
+
+        .esther-rosio-page .footer > svg {
+          color: #e6d4ae;
+        }
+
+        .esther-rosio-page .footer .script {
+          margin-top: 15px;
+          color: #e6d4ae;
+        }
+
+        .esther-rosio-page .footer h2 {
+          font-size: clamp(2.5rem, 7vw, 4.5rem);
+          margin: 0 0 15px;
+        }
+
+        .esther-rosio-page .footer > p:not(.script) {
+          font-size: 0.8rem;
+          letter-spacing: 0.08em;
+        }
+
+        .esther-rosio-page .footer-line {
+          display: block;
+          height: 1px;
+          width: 50px;
+          background: #e6d4ae;
+          margin: 28px auto;
+        }
+
+        .esther-rosio-page .footer small {
+          font-size: 0.57rem;
+          letter-spacing: 0.18em;
+          color: #ffffffa6;
+        }
+
+        @keyframes jn-appear {
+          from {
+            opacity: 0;
+            transform: translateY(14px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        /* =========================================
+           RESPONSIVE
+        ========================================= */
+
+        @media (max-width: 650px) {
+          .esther-rosio-page section {
+            padding: 25px 20px;
+          }
+
+          .esther-rosio-page .hero {
+            min-height: 100svh;
+          }
+
+          .esther-rosio-page .hero-image {
+            background-position: 57% center;
+          }
+
+          .esther-rosio-page .hero .script {
+            margin-top: 38px;
+          }
+
+          .esther-rosio-page .hero-date {
+            line-height: 1.8;
+          }
+
+          .esther-rosio-page .music-button {
+            top: 12px;
+            right: 12px;
+            padding: 10px 12px;
+          }
+
+          .esther-rosio-page .music-button span {
+            display: none;
+          }
+
+          .esther-rosio-page .gallery {
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+          }
+
+          .esther-rosio-page .gallery-photo img,
+          .esther-rosio-page .photo-2 img {
+            height: 230px;
+          }
+
+          .esther-rosio-page .photo-2 {
+            grid-column: span 2;
+            grid-row: 1;
+          }
+
+          .esther-rosio-page .photo-2 img {
+            height: 300px;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .floating-sunflowers .sunflower-button {
+            animation: none;
+            opacity: 1;
+            bottom: 12%;
+          }
+
+
+          .esther-rosio-page *,
+          .esther-rosio-page *::before,
+          .esther-rosio-page *::after {
+            scroll-behavior: auto !important;
+            animation-duration: 0.01ms !important;
+            transition-duration: 0.01ms !important;
+          }
+        }
+      `})}W(`div`)({width:`100%`,maxWidth:`420px`,margin:`10px auto`,padding:`10px`,textAlign:`center`}),W(`div`)({display:`flex`,flexDirection:`column`,width:`100%`,maxWidth:`420px`,margin:`25px auto`,padding:`10px`,gap:`2rem`,textAlign:`center`});var pg=Array.from({length:18},(e,t)=>({id:t+1,style:{"--left":`${(t*37+7)%96}%`,"--size":`${18+t%5*7}px`,"--duration":`${12+t%6*2}s`,"--delay":`${-(t*1.4)}s`,"--drift":`${t%2==0?1:-1}`,"--rotation":`${t%4*18-27}deg`}})),mg=`Te quiero ❤️(Te extraño muchísimo.(Eres la mujer a quien más quiero en la vida.(Eres una mujer muy especial para mí.(Te adoro, mi niña hermosa.(Eres mi princesita hermosa.(Mi pedacito de cielo. ☁️(Te quiero, mi niña hermosa.(Me encanta cuando sonríes.(Te amo ❤️(Eres mi pensamiento favorito.(Qué bonita eres, Esther.(Siempre tendrás un lugar especial en mi corazón.(Tu sonrisa ilumina mis días.(Si pudiera, te daría un abrazo ahora mismo.(Eres una bendición en mi vida.(Me encantas tal y como eres.(No sabes cuánto te quiero.(Eres mi flor más bonita. 🌻(Ojalá pudiera verte ahora.(Me haces sonreír con solo recordarte.(Eres un regalo hermoso de la vida.(Nunca olvides lo especial que eres.(Te mando un millón de besitos.(Mi niña bonita, te adoro.(Eres mi rayito de sol. ☀️(Qué suerte la mía de haberte conocido.(Siempre deseo verte feliz.(Tu sonrisa es mi debilidad.(Te llevo siempre en mi corazón.(Eres más bonita que mil girasoles.(Quisiera abrazarte muy fuerte.(Me encanta tu forma de ser.(Eres una persona maravillosa.(No hay flor que supere tu belleza.(Te pienso más de lo que imaginas.(Mi corazón siempre te guarda cariño.(Que nunca te falten motivos para sonreír.(Eres mi pedacito de felicidad.(Hoy y siempre deseo lo mejor para ti.(Te mereces todo lo bonito del mundo.(Si sonríes, mi día ya es más bonito.(Un besito para mi princesita.(Eres única, nunca lo olvides.(Te quiero más de lo que las palabras pueden decir.(Siempre serás alguien muy especial para mí.`.split(`(`),hg=()=>{let[e,t]=(0,_.useState)(!1),[n,r]=(0,_.useState)(``),[i,a]=(0,_.useState)(!1),[o,s]=(0,_.useState)(``),[c,l]=(0,_.useState)(0),u=(0,_.useRef)(null),d=new URLSearchParams(window.location.search).get(`invitado`)?.trim()||`Familia invitada`;async function f(){let e=u.current;if(e)try{e.paused?(await e.play(),t(!0),r(``)):(e.pause(),t(!1))}catch{t(!1),r(`No se pudo reproducir la música. Inténtalo nuevamente.`)}}async function p(){a(!0);let e=u.current;if(e)try{e.currentTime===0&&(e.currentTime=0),await e.play(),t(!0),r(``)}catch{t(!1),r(`No se pudo reproducir la música. Puedes activarla desde el botón.`)}}let m=()=>{let e=Math.floor(Math.random()*mg.length);s(mg[e]),l(e=>e+1)};return(0,_.useEffect)(()=>{if(!o)return;let e=window.setTimeout(()=>{s(``)},3e3);return()=>window.clearTimeout(e)},[o,c]),(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(fg,{}),(0,B.jsxs)(`main`,{className:`esther-rosio-page`,children:[i?(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(wh,{image:eg,nombreInvitado:d}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsx)(Cm,{frase:`Este es el día que hizo el Señor; alegrémonos y gocémonos en él.`,cita:`Salmos 118:24`}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsxs)(`section`,{className:`hero`,id:`inicio`,children:[(0,B.jsx)(`div`,{className:`hero-image`,role:`img`,"aria-label":`Fotografía de Esther Rosio`}),(0,B.jsx)(`div`,{className:`hero-overlay`}),(0,B.jsxs)(`div`,{className:`hero-content`,children:[(0,B.jsx)(`p`,{className:`script`,children:`Un día especial, una vida llena de bendiciones y muchos motivos para celebrar.`}),(0,B.jsxs)(`div`,{className:`hero-divider`,children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:18}),(0,B.jsx)(`span`,{})]}),(0,B.jsxs)(`p`,{className:`hero-kicker`,children:[(0,B.jsx)(`span`,{}),`CELEBRAMOS LA VIDA`,(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`h1`,{children:`Esther Rosio`}),(0,B.jsxs)(`div`,{className:`hero-divider`,children:[(0,B.jsx)(`span`,{}),(0,B.jsx)(dr,{size:16}),(0,B.jsx)(`span`,{})]}),(0,B.jsx)(`p`,{className:`hero-date`,children:`12 DE DICIEMBRE`}),(0,B.jsx)(`p`,{className:`body-copy`,children:`Que este nuevo año de vida esté lleno de alegría, amor, salud y hermosos momentos. Que Dios ilumine siempre tu camino.`})]}),(0,B.jsx)(`div`,{className:`hero-bottom`,children:`CON CARIÑO Y BUENOS DESEOS`})]}),(0,B.jsxs)(`section`,{className:`intro`,children:[(0,B.jsx)(`p`,{className:`eyebrow`,children:`UN DÍA PARA RECORDAR`}),(0,B.jsxs)(`h2`,{children:[`Hoy celebramos `,(0,B.jsx)(`em`,{children:`tu vida`})]}),(0,B.jsx)(`p`,{className:`body-copy`,children:`Hay fechas que se convierten en recuerdos especiales. Hoy es una oportunidad para agradecer por la vida, compartir sonrisas y disfrutar de cada momento.`}),(0,B.jsx)(`p`,{className:`script`,children:`¡Feliz cumpleaños!`})]}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsx)(`section`,{className:`letter-section`,children:(0,B.jsxs)(`div`,{className:`letter-card`,children:[(0,B.jsx)(`p`,{className:`script`,children:`Querida Esther:`}),(0,B.jsx)(`p`,{children:`Hoy quiero desearte un cumpleaños maravilloso. Hay recuerdos que conservan un lugar especial, incluso cuando el tiempo y la distancia hacen que los caminos se separen.`}),(0,B.jsx)(`p`,{children:`Siempre he admirado la persona que eres y deseo que la vida te regale muchas razones para sonreír.`}),(0,B.jsx)(`p`,{children:`Que Dios bendiga tus sueños, ilumine tus pasos y te acompañe en cada nuevo comienzo.`}),(0,B.jsx)(`p`,{className:`script`,children:`Con muchísimo cariño.`})]})}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsxs)(`section`,{className:`gallery-section`,children:[(0,B.jsxs)(`div`,{className:`section-heading`,children:[(0,B.jsx)(`p`,{className:`eyebrow`,children:`MOMENTOS ESPECIALES`}),(0,B.jsxs)(`h2`,{children:[`Recuerdos `,(0,B.jsx)(`em`,{children:`inolvidables`})]}),(0,B.jsx)(`p`,{className:`body-copy`,children:`Cada fotografía guarda una historia, una sonrisa y un momento que merece ser recordado.`})]}),(0,B.jsx)($m,{images:dg.gallery})]}),(0,B.jsx)(xm,{width:`280px`,size:22}),(0,B.jsxs)(`section`,{className:`final-section`,children:[(0,B.jsx)(dr,{size:32,color:`#C7A45A`,strokeWidth:1.5}),(0,B.jsx)(`p`,{className:`script`,children:`Que nunca falten motivos para sonreír`}),(0,B.jsx)(`h2`,{children:`¡Feliz cumpleaños!`}),(0,B.jsx)(`p`,{className:`body-copy`,children:`Que Dios te regale muchos años más de vida, llenos de amor, paz y felicidad.`})]}),(0,B.jsxs)(`footer`,{className:`footer`,children:[(0,B.jsx)(dr,{size:25,strokeWidth:1.5}),(0,B.jsx)(`p`,{className:`script`,children:`Con cariño`}),(0,B.jsx)(`h2`,{children:`Xavier M. Acuña`}),(0,B.jsx)(`span`,{className:`footer-line`}),(0,B.jsx)(`p`,{children:`UN RECUERDO ESPECIAL PARA UN DÍA ESPECIAL`}),(0,B.jsx)(`small`,{children:`HECHO CON CARIÑO`})]})]}):(0,B.jsx)(Ip,{coupleName:`Con Cariño`,guestName:`Esther Rosio Correa C.`,setOpenCard:p}),i&&(0,B.jsxs)(B.Fragment,{children:[(0,B.jsxs)(`button`,{type:`button`,className:`music-button ${e?`is-playing`:``}`,onClick:f,"aria-label":e?`Pausar música`:`Reproducir música`,children:[e?(0,B.jsx)(_r,{size:17}):(0,B.jsx)(yr,{size:17}),(0,B.jsx)(sr,{size:17}),(0,B.jsx)(`span`,{children:e?`Pausar música`:`Reproducir música`})]}),n&&(0,B.jsx)(`p`,{className:`music-error`,children:n})]}),(0,B.jsx)(`audio`,{ref:u,src:`/music/amorporsiempre.mp3`,loop:!0,preload:`none`})]}),i&&(0,B.jsxs)(B.Fragment,{children:[(0,B.jsx)(`div`,{className:`floating-sunflowers`,"aria-label":`Girasoles interactivos`,children:pg.map(e=>(0,B.jsx)(`button`,{type:`button`,className:`sunflower-button`,style:e.style,onClick:m,"aria-label":`Descubrir un mensaje especial`,title:`Tócame 🌻`,children:`🌻`},e.id))}),o&&(0,B.jsxs)(`div`,{className:`sunflower-message`,role:`status`,"aria-live":`polite`,children:[(0,B.jsx)(`span`,{className:`message-heart`,"aria-hidden":`true`,children:`♥`}),(0,B.jsx)(`p`,{children:o}),(0,B.jsx)(`span`,{className:`message-flower`,"aria-hidden":`true`,children:`🌻`})]},c)]})]})},gg=W(`main`)({minHeight:`100dvh`,width:`100%`,boxSizing:`border-box`,display:`flex`,justifyContent:`center`,alignItems:`center`,padding:`24px`,background:`linear-gradient(135deg, #faf4e2 0%, #f5e8dc 100%)`}),_g=W(`section`)({width:`100%`,maxWidth:`520px`,boxSizing:`border-box`,padding:`36px`,background:`#f5d4d4`,border:`1.2px solid #cf919a`,borderRadius:`24px`,boxShadow:`0 15px 45px rgba(44, 2, 12, 0.15)`,"@media (max-width: 600px)":{padding:`26px 20px`,borderRadius:`20px`}}),vg=W(`h1`)({margin:`0 0 10px`,textAlign:`center`,color:`#3d0411`,fontFamily:`'Alex Brush', cursive`,fontSize:`3rem`,fontWeight:400,lineHeight:1.1,"@media (max-width: 600px)":{fontSize:`2rem`}}),yg=W(`p`)({margin:`0 auto 10px`,maxWidth:`420px`,textAlign:`center`,color:`#6b5b5f`,fontFamily:`Georgia, serif`,fontSize:`0.95rem`,lineHeight:1.6}),bg=W(`label`)({display:`block`,marginBottom:`8px`,color:`#2c020c`,fontFamily:`Georgia, serif`,fontSize:`0.9rem`,fontWeight:600}),xg=W(`input`)({width:`100%`,height:`50px`,boxSizing:`border-box`,padding:`0 15px`,border:`1px solid #d8c7c9`,borderRadius:`12px`,background:`#fff`,color:`#2c020c`,fontFamily:`Georgia, serif`,fontSize:`15px`,outline:`none`,transition:`all 0.2s ease`,"&::placeholder":{color:`#aaa`},"&:focus":{borderColor:`#8b1e3f`,boxShadow:`0 0 0 3px rgba(139, 30, 63, 0.10)`}}),Sg=W(`button`)({width:`100%`,height:`52px`,marginTop:`16px`,border:`none`,borderRadius:`12px`,background:`#8b1e3f`,color:`#fff`,fontFamily:`Georgia, serif`,fontSize:`15px`,fontWeight:600,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover:not(:disabled)":{background:`#6f1732`,transform:`translateY(-1px)`},"&:disabled":{opacity:.45,cursor:`not-allowed`}}),Cg=W(`div`)({marginTop:`5px`,paddingTop:`5px`,borderTop:`1px solid #eee0e2`}),wg=W(`div`)({display:`flex`,alignItems:`center`,gap:`8px`,"& input":{flex:1,minWidth:0,fontSize:`13px`}}),Tg=W(`button`)({flexShrink:0,width:`50px`,height:`50px`,display:`flex`,alignItems:`center`,justifyContent:`center`,border:`none`,borderRadius:`12px`,background:`#2c020c`,color:`#fff`,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover":{background:`#4a0717`}}),Eg=W(`div`)({display:`flex`,gap:`10px`,marginTop:`14px`,"@media (max-width: 480px)":{flexDirection:`column`}}),Dg=W(`button`)({flex:1,minHeight:`48px`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,border:`none`,borderRadius:`12px`,background:`#8b1e3f`,color:`#fff`,fontFamily:`Georgia, serif`,fontSize:`14px`,fontWeight:600,cursor:`pointer`,transition:`all 0.2s ease`,"&:hover":{background:`#6f1732`}}),Og=W(`a`)({flex:1,minHeight:`48px`,boxSizing:`border-box`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`8px`,border:`1px solid #8b1e3f`,borderRadius:`12px`,background:`#fff`,color:`#8b1e3f`,textDecoration:`none`,fontFamily:`Georgia, serif`,fontSize:`14px`,fontWeight:600,transition:`all 0.2s ease`,"&:hover":{background:`#faf0f3`}}),kg=W(`p`)({margin:`14px 0 0`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`6px`,color:`#397044`,fontFamily:`Georgia, serif`,fontSize:`13px`}),Ag=W(`button`)({width:`100%`,display:`flex`,alignItems:`center`,justifyContent:`center`,gap:`9px`,marginTop:`10px`,padding:`15px 18px`,border:`1px solid #74394a`,borderRadius:`12px`,color:`#74394a`,background:`#fff`,fontFamily:`inherit`,fontSize:`14px`,fontWeight:600,cursor:`pointer`,transition:`all 0.25s ease`,"&:hover":{background:`#74394a`,color:`#fffaf7`},"&:active":{transform:`scale(0.98)`}}),jg=`https://xavieventos.vercel.app/esther-rosio/`,Mg=()=>{let[e,t]=(0,_.useState)(``),[n,r]=(0,_.useState)(``),[i,a]=(0,_.useState)(!1);(0,_.useEffect)(()=>{e.trim()||(r(``),a(!1))},[e]);let o=async()=>{if(n)try{await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},2e3)}catch(e){console.error(`No se pudo copiar el enlace:`,e)}},s=e=>e.toLowerCase().replace(/\s+/g,` `).replace(/(^|\s)\S/g,e=>e.toUpperCase()),c=async()=>{if(n)try{let t=await fetch(Zh);if(!t.ok)throw Error(`No se pudo cargar la imagen`);let r=await t.blob(),i=new File([r],`invitacion-jose-luis-norma.webp`,{type:r.type||`image/webp`}),o={title:`Invitación de José Luis & Norma`,text:`${e}\n`,url:n,files:[i]};if(navigator.share&&navigator.canShare&&navigator.canShare({files:[i]})){await navigator.share(o);return}await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},2e3)}catch(e){if(e.name===`AbortError`)return;console.error(`No se pudo compartir:`,e);try{await navigator.clipboard.writeText(n),a(!0),setTimeout(()=>{a(!1)},1500)}catch(e){console.error(`No se pudo copiar el enlace:`,e)}}},l=()=>{let t=e.trim();if(!t){r(``);return}let n=`${jg}?invitado=${encodeURIComponent(t)}`;r(n),a(!1)};return(0,B.jsx)(gg,{children:(0,B.jsxs)(_g,{children:[(0,B.jsx)(vg,{children:`Generar invitación`}),(0,B.jsx)(xm,{}),(0,B.jsx)(yg,{children:`Introduce el nombre de la persona o familia que recibirá la invitación.`}),(0,B.jsx)(bg,{htmlFor:`guestName`,children:`Nombre del invitado`}),(0,B.jsx)(xg,{id:`guestName`,type:`text`,value:e,onChange:e=>{t(s(e.target.value))},placeholder:`Ej. Heriberto Mamani y Familia`,onKeyDown:e=>{e.key===`Enter`&&l()}}),(0,B.jsx)(Sg,{type:`button`,onClick:l,disabled:!e.trim(),children:`Generar invitación`}),n&&(0,B.jsxs)(Cg,{children:[(0,B.jsx)(xm,{}),(0,B.jsx)(bg,{htmlFor:`generatedUrl`,children:`Enlace generado`}),(0,B.jsxs)(wg,{children:[(0,B.jsx)(xg,{id:`generatedUrl`,type:`text`,value:n,readOnly:!0}),(0,B.jsx)(Tg,{type:`button`,onClick:o,title:`Copiar enlace`,children:i?(0,B.jsx)(tr,{size:20}):(0,B.jsx)(ar,{size:20})})]}),(0,B.jsxs)(Eg,{children:[(0,B.jsxs)(Dg,{type:`button`,onClick:c,children:[(0,B.jsx)(Cr,{size:18}),`Compartir invitación`]}),(0,B.jsxs)(Og,{href:n,target:`_blank`,rel:`noopener noreferrer`,children:[(0,B.jsx)(lr,{size:18}),`Abrir invitación`]}),(0,B.jsxs)(Ag,{onClick:()=>{t(``),r(``),a(!1)},children:[(0,B.jsx)(xr,{size:18}),`Generar nueva invitación`]})]}),i&&(0,B.jsxs)(kg,{children:[(0,B.jsx)(tr,{size:16}),`Enlace copiado correctamente.`]})]})]})})};function Ng(){return(0,B.jsx)(En,{children:(0,B.jsxs)(Ht,{children:[(0,B.jsx)(Bt,{path:`/`,element:(0,B.jsx)(zt,{to:`/joselo-&-norma`,replace:!0})}),(0,B.jsx)(Bt,{path:`/joselo-&-norma`,element:(0,B.jsx)(Fh,{})}),(0,B.jsx)(Bt,{path:`/esther-rosio`,element:(0,B.jsx)(hg,{})}),(0,B.jsx)(Bt,{path:`/invitation-generator-joselo-norma/admin`,element:(0,B.jsx)($h,{})}),(0,B.jsx)(Bt,{path:`/invitation-generator-esther-rosio/admin`,element:(0,B.jsx)(Mg,{})}),(0,B.jsx)(Bt,{path:`*`,element:(0,B.jsx)(zt,{to:`/joselo-&-norma`,replace:!0})})]})})}function Pg(){return(0,B.jsx)(Ng,{})}Ir.createRoot(document.getElementById(`root`)).render((0,B.jsx)(_.StrictMode,{children:(0,B.jsx)(Pg,{})}));

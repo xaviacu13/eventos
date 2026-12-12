@@ -2,8 +2,6 @@ import { useEffect, useState } from "react";
 import { Heart } from "lucide-react";
 import SwipeDownIcon from "@mui/icons-material/SwipeDown";
 
-import { CONFIG } from "../../config/joseloNorma";
-
 import {
   PictureBackground,
   PictureContainer,
@@ -13,8 +11,6 @@ import {
   HeroKicker,
   CoupleName,
   HeroDivider,
-  HeroDate,
-  InvitationRecipient,
   InvitationDescription,
   HeroBottom,
   GestureContainer,
