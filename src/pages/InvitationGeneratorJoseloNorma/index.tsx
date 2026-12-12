@@ -1,1 +1,1 @@
-export { default } from "./InvitationGeneratorJoseloNorma"
+export { default } from "./InvitationGeneratorJoseloNorma";

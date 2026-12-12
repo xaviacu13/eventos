@@ -8,3 +8,5 @@ export { default as Sponsors } from "./Sponsors";
 export { default as Hero } from "./Hero";
 export { default as EventLocation } from "./EventLocation";
 export { default as WeddingCalendar } from "./WeddingCalendar";
+export { default as BirthdayCard } from "./BirthdayCard";
+export { default as BirthdayCalendar } from "./BirthdayCalendar";
