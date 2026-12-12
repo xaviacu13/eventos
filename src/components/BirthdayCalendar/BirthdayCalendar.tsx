@@ -34,10 +34,10 @@ const BirthdayCalendar = () => {
           <div
             key={day ?? `empty-${index}`}
             className={`calendar-day ${
-              day === 19 ? "is-wedding-day" : ""
+              day === 12 ? "is-wedding-day" : ""
             }`}
           >
-            {day === 19 ? (
+            {day === 12 ? (
               <span className="wedding-day-number">
                 {day}
                 <Heart size={10} fill="currentColor" />
@@ -51,13 +51,9 @@ const BirthdayCalendar = () => {
 
       <div className="calendar-footer">
         <span />
-        <p>SÁBADO 19 DE DICIEMBRE</p>
+        <p>SÁBADO 12 DE DICIEMBRE</p>
         <span />
       </div>
-
-      <p className="calendar-message">
-        ¡El día que comienza nueva historia juntos!
-      </p>
     </CalendarContainer>
   );
 };

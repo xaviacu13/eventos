@@ -9,6 +9,7 @@ import {
   HeartDivider,
   BibleVerse,
   Hero,
+  BirthdayCalendar,
 } from "../../components";
 
 import esther from "../../assets/images/esther/3.png";
@@ -27,7 +28,6 @@ const SUNFLOWERS = Array.from({ length: 18 }, (_, index) => ({
     "--rotation": `${(index % 4) * 18 - 27}deg`,
   } as CSSProperties,
 }));
-
 
 const LOVE_MESSAGES = [
   // Tus frases originales
@@ -93,8 +93,6 @@ const EstherRosio = () => {
   const params = new URLSearchParams(window.location.search);
 
   const nombreInvitado = params.get("invitado")?.trim() || "Familia invitada";
-
-
 
   async function toggleMusic() {
     const audio = audioRef.current;
@@ -173,28 +171,14 @@ const EstherRosio = () => {
           />
         ) : (
           <>
-            {/* =====================================
-                TARJETA PRINCIPAL
-            ===================================== */}
-
             <BirthdayCard image={esther} nombreInvitado={nombreInvitado} />
-
             <HeartDivider width="280px" size={22} />
-
-            {/* =====================================
-                VERSÍCULO BÍBLICO
-            ===================================== */}
-
             <BibleVerse
-              frase="Este es el día que hizo el Señor; alegrémonos y gocémonos en él."
-              cita="Salmos 118:24"
+              frase="Las muchas aguas no podrán apagar el amor, ni lo ahogarán los ríos."
+              cita="Cantares 8:7"
             />
 
             <HeartDivider width="280px" size={22} />
-
-            {/* =====================================
-                PORTADA PRINCIPAL
-            ===================================== */}
 
             <section className="hero" id="inicio">
               <div
@@ -220,11 +204,11 @@ const EstherRosio = () => {
 
                 <p className="hero-kicker">
                   <span />
-                  CELEBRAMOS LA VIDA
+                  HOY SELEBRAMOS TU DIA
                   <span />
                 </p>
 
-                <h1>Esther Rosio</h1>
+                <h1>Querida Esther</h1>
 
                 <div className="hero-divider">
                   <span />
@@ -232,26 +216,23 @@ const EstherRosio = () => {
                   <span />
                 </div>
 
-                <p className="hero-date">12 DE DICIEMBRE</p>
-
+                {/* <p className="hero-date">12 DE DICIEMBRE</p> */}
                 <p className="body-copy">
-                  Que este nuevo año de vida esté lleno de alegría, amor, salud
-                  y hermosos momentos. Que Dios ilumine siempre tu camino.
+                  Que cada día de tu vida esté lleno de amor, alegría y momentos
+                  que hagan sonreír tu corazón. Que Dios te cuide, ilumine tus
+                  pasos y llene tu camino de bendiciones. Nunca dejes de brillar
+                  con esa luz tan hermosa que te hace única.
                 </p>
               </div>
 
-              <div className="hero-bottom">CON CARIÑO Y BUENOS DESEOS</div>
+              <div className="hero-bottom">CON CARIÑO Y MUCHO AMOR</div>
             </section>
-
-            {/* =====================================
-                INTRODUCCIÓN
-            ===================================== */}
 
             <section className="intro">
               <p className="eyebrow">UN DÍA PARA RECORDAR</p>
 
               <h2>
-                Hoy celebramos <em>tu vida</em>
+                Hoy quiero <em>celebrar contigo</em>
               </h2>
 
               <p className="body-copy">
@@ -259,15 +240,12 @@ const EstherRosio = () => {
                 oportunidad para agradecer por la vida, compartir sonrisas y
                 disfrutar de cada momento.
               </p>
+              <BirthdayCalendar />
 
               <p className="script">¡Feliz cumpleaños!</p>
             </section>
 
             <HeartDivider width="280px" size={22} />
-
-            {/* =====================================
-                MENSAJE ESPECIAL
-            ===================================== */}
 
             <section className="letter-section">
               <div className="letter-card">
@@ -295,10 +273,6 @@ const EstherRosio = () => {
 
             <HeartDivider width="280px" size={22} />
 
-            {/* =====================================
-                GALERÍA DE FOTOGRAFÍAS
-            ===================================== */}
-
             <section className="gallery-section">
               <div className="section-heading">
                 <p className="eyebrow">MOMENTOS ESPECIALES</p>
@@ -318,14 +292,10 @@ const EstherRosio = () => {
 
             <HeartDivider width="280px" size={22} />
 
-            {/* =====================================
-                MENSAJE FINAL
-            ===================================== */}
-
             <section className="final-section">
               <Heart size={32} color="#C7A45A" strokeWidth={1.5} />
 
-              <p className="script">Que nunca falten motivos para sonreír</p>
+              <p className="script">Que nunca te falten motivos para sonreír</p>
 
               <h2>¡Feliz cumpleaños!</h2>
 
@@ -333,11 +303,10 @@ const EstherRosio = () => {
                 Que Dios te regale muchos años más de vida, llenos de amor, paz
                 y felicidad.
               </p>
+              <p className="body-copy">
+                ¡Y que tus días sean siempre tan radiantes como tu sonrisa!
+              </p>
             </section>
-
-            {/* =====================================
-                PIE DE PÁGINA
-            ===================================== */}
 
             <footer className="footer">
               <Heart size={25} strokeWidth={1.5} />
@@ -350,14 +319,10 @@ const EstherRosio = () => {
 
               <p>UN RECUERDO ESPECIAL PARA UN DÍA ESPECIAL</p>
 
-              <small>HECHO CON CARIÑO</small>
+              <small>HECHO CON MUCHO CARIÑO Y AMOR</small>
             </footer>
           </>
         )}
-
-        {/* =====================================
-            CONTROL DE MÚSICA
-        ===================================== */}
 
         {isOpenCard && (
           <>
@@ -378,10 +343,6 @@ const EstherRosio = () => {
           </>
         )}
 
-        {/* =====================================
-            AUDIO
-        ===================================== */}
-
         <audio
           ref={audioRef}
           src="/music/amorporsiempre.mp3"
@@ -390,10 +351,12 @@ const EstherRosio = () => {
         />
       </main>
 
-      {/* GIRASOLES INTERACTIVOS EN TODA LA PÁGINA */}
       {isOpenCard && (
         <>
-          <div className="floating-sunflowers" aria-label="Girasoles interactivos">
+          <div
+            className="floating-sunflowers"
+            aria-label="Girasoles interactivos"
+          >
             {SUNFLOWERS.map((flower) => (
               <button
                 key={flower.id}
@@ -416,9 +379,13 @@ const EstherRosio = () => {
               role="status"
               aria-live="polite"
             >
-              <span className="message-heart" aria-hidden="true">♥</span>
+              <span className="message-heart" aria-hidden="true">
+                ♥
+              </span>
               <p>{activeMessage}</p>
-              <span className="message-flower" aria-hidden="true">🌻</span>
+              <span className="message-flower" aria-hidden="true">
+                🌻
+              </span>
             </div>
           )}
         </>

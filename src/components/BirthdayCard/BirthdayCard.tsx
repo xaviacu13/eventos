@@ -61,7 +61,7 @@ export default function BirthdayCard({
           </WeddingRings> */}
           <HeroKicker>
             <span />
-            Con mucho cariño para:
+            Con mucho cariño para tí:
             <span />
           </HeroKicker>
 
@@ -76,10 +76,13 @@ export default function BirthdayCard({
           {/* <HeroDate>{CONFIG.dateLabel}</HeroDate> */}
 
           <InvitationDescription>
-            Querida Esther, en este día tan especial quiero desearte un cumpleaños lleno de alegría, amor y momentos inolvidables. Que cada instante de este nuevo año de vida esté colmado de bendiciones y felicidad.
+            Hay personas que hacen más bonito el mundo con su presencia, y tú
+            eres una de ellas. Hoy deseo que la vida te abrace con nuevas
+            alegrías, que tus sueños encuentren su camino y que cada día tengas
+            una razón para sonreír. Que nunca te falten amor, salud y
+            bendiciones. < br/> ¡Disfruta cada instante, porque hoy es un dia muy especial!
           </InvitationDescription>
-            <HeroBottom>¡Feliz cumpleaños!</HeroBottom>
-
+          <HeroBottom>¡Feliz cumpleaños!</HeroBottom>
         </HeroContent>
 
         {showInstruction && (
@@ -91,7 +94,6 @@ export default function BirthdayCard({
             <SwipeMessage>Desliza hacia abajo</SwipeMessage>
           </GestureContainer>
         )}
-      
 
         {/* <HeroBottom>CON TODO NUESTRO AMOR</HeroBottom> */}
       </PictureContainer>

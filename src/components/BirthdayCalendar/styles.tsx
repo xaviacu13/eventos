@@ -5,8 +5,8 @@ export const CalendarContainer = styled.div`
   max-width: 390px;
   margin: 10px auto 5px;
   padding: 30px 25px;
-  background: #fae2f6;
-  border: 1px solid #f5beeb;
+  background: #f6f4ef;
+  border: 1px solid #f8efa3;
   border-radius: 20px;
   box-shadow: 0 12px 35px rgba(116, 57, 74, 0.09);
   text-align: center;
