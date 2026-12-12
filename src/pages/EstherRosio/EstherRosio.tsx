@@ -52,7 +52,6 @@ const LOVE_MESSAGES = [
   "Eres mi todo, mi amor eterno.",
   "Te quiero con todo mi corazón.",
   "Eres la luz que ilumina mi vida.",
-  "Me haces sentir completo/a y amado/a.",
   "Me haces sentir como la persona más afortunada del mundo.",
   "Eres mi refugio seguro y mi lugar feliz.",
   "Siempre me haces sentir una persona increíblemente afortunada.",
